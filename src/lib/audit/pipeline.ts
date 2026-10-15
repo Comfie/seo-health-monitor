@@ -48,7 +48,7 @@ export function buildAuditMeta(
   return {
     siteHost: crawl.siteHost,
     origin: crawl.origin,
-    robots: { ...crawl.robots, content: crawl.robots.content?.slice(0, 5000) },
+    robots: { ...crawl.robots, content: crawl.robots.content?.slice(0, 500_000) },
     sitemap: { files: crawl.sitemap.files, found: crawl.sitemap.found, urlCount: crawl.sitemap.urls.length, sampleUrls: crawl.sitemap.urls.slice(0, 100) },
     httpToHttps: crawl.httpToHttps,
     hostVariant: crawl.hostVariant,

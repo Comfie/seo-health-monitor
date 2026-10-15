@@ -1,0 +1,2984 @@
+[
+  {
+    "inputUrl": "https://beanthere.co.za/",
+    "source": "actual public HTTP crawl",
+    "at": "2026-10-15T22:17:39.605Z",
+    "elapsedMs": 15082,
+    "analysisMs": 53,
+    "result": {
+      "format": "seo-health-monitor-geo",
+      "analysedAt": "2026-10-15T22:17:39.605Z",
+      "sourceAuditId": 0,
+      "sourceCompletedAt": "2026-10-15T22:17:39.594Z",
+      "origin": "https://beanthere.co.za",
+      "methodology": {
+        "version": "1.0.0",
+        "weights": {
+          "access": 30,
+          "entity": 25,
+          "content": 20,
+          "trust": 15,
+          "schema": 10
+        },
+        "checkIds": [
+          "crawler-access",
+          "search-directives",
+          "http-access",
+          "html-readable",
+          "internal-discovery",
+          "seo-discovery",
+          "entity-name",
+          "entity-description",
+          "entity-offerings",
+          "entity-contact",
+          "entity-consistency",
+          "service-area",
+          "descriptive-headings",
+          "page-context",
+          "duplicate-content",
+          "article-attribution",
+          "time-transparency",
+          "claim-support",
+          "schema-syntax",
+          "schema-fields",
+          "schema-visible",
+          "schema-references"
+        ],
+        "formula": "Each applicable check has equal weight within its category. Score = 100 × earned measured weight / measured weight. Coverage = measured weight / applicable weight × 100. Unknown stays in coverage denominator; NA is disclosed and excluded. Pass=1, review=0.5, fail=0."
+      },
+      "profileRevision": 0,
+      "scoreLabel": "GEO Readiness Score — SEO Health Monitor's assessment",
+      "categories": {
+        "access": {
+          "label": "Access and discoverability",
+          "score": 100,
+          "coverage": 83,
+          "measured": 5,
+          "applicable": 6,
+          "total": 6
+        },
+        "entity": {
+          "label": "Business and entity clarity",
+          "score": 92,
+          "coverage": 100,
+          "measured": 6,
+          "applicable": 6,
+          "total": 6
+        },
+        "content": {
+          "label": "Content usefulness and answerability",
+          "score": 100,
+          "coverage": 100,
+          "measured": 3,
+          "applicable": 3,
+          "total": 3
+        },
+        "trust": {
+          "label": "Factual support and transparency",
+          "score": 100,
+          "coverage": 100,
+          "measured": 1,
+          "applicable": 1,
+          "total": 3
+        },
+        "schema": {
+          "label": "Structured content accuracy",
+          "score": 100,
+          "coverage": 75,
+          "measured": 3,
+          "applicable": 4,
+          "total": 4
+        }
+      },
+      "score": 98,
+      "coverage": 93,
+      "checks": [
+        {
+          "id": "crawler-access",
+          "category": "access",
+          "title": "Search crawler rules",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Googlebot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Googlebot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Googlebot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Bingbot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Bingbot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Bingbot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "OAI-SearchBot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "OAI-SearchBot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "OAI-SearchBot: Explicitly allowed; User-agent: *; allow: / (line 24); longest match, allow wins ties.; source https://beanthere.co.za/robots.txt"
+            }
+          ],
+          "action": "Review whether the observed search restrictions are intentional. Preserve deliberate training opt-outs and private paths.",
+          "why": "Robots permissions affect automatic discovery but do not prove network access.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "high",
+          "effort": "low"
+        },
+        {
+          "id": "search-directives",
+          "category": "access",
+          "title": "Index and snippet controls",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            }
+          ],
+          "action": "Check the scope and purpose of each directive before changing it. Keep restrictions on private or intentionally excluded pages.",
+          "why": "Search indexing and snippet controls can restrict search use of page content.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "http-access",
+          "category": "access",
+          "title": "HTTP accessibility",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "HTTP 200"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "HTTP 200"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "HTTP 200"
+            }
+          ],
+          "action": "Resolve unintended HTTP errors and broken entry pages; confirm availability from the intended audience's network.",
+          "why": "Visitors and crawlers need reachable pages.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "high",
+          "effort": "low"
+        },
+        {
+          "id": "html-readable",
+          "category": "access",
+          "title": "Readable HTML evidence",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Readable text extracted from HTTP HTML."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Readable text extracted from HTTP HTML."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Readable text extracted from HTTP HTML."
+            }
+          ],
+          "action": "Verify important content in a rendered browser and Search Console. Consider server rendering where it benefits visitors and reliable discovery.",
+          "why": "This HTTP crawler cannot execute JavaScript; this finding does not prove invisibility to search engines.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "internal-discovery",
+          "category": "access",
+          "title": "Internal page discovery",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Discovery source: start; depth 0"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Discovery source: link; depth 1"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Discovery source: link; depth 1"
+            }
+          ],
+          "action": "Link useful pages from relevant navigation or supporting content. Review the sample before treating a page as orphaned.",
+          "why": "Internal links help visitors find supporting information.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "seo-discovery",
+          "category": "access",
+          "title": "Canonical, link and sitemap evidence",
+          "outcome": "unknown",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za",
+              "observation": "Sitemap observed: true; original SEO findings reused without network requests."
+            }
+          ],
+          "action": "Review the original SEO findings and align canonical URLs, redirects and useful internal links. A sitemap is helpful but optional.",
+          "why": "Consistent discovery signals help locate the intended source.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": null,
+          "status": "unavailable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-name",
+          "category": "entity",
+          "title": "Identifiable business name",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "og:site_name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "og:site_name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "og:site_name: Bean There Coffee Company"
+            }
+          ],
+          "action": "Review and add factual name information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-description",
+          "category": "entity",
+          "title": "Clear business introduction",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Own your own Profitec today"
+            }
+          ],
+          "action": "Review and add factual description information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325"
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "info@beanthere.co.za; info@beanthere.co.zafind; +27 87 310 3100; 44 Stanley Ave"
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-consistency",
+          "category": "entity",
+          "title": "Business identity consistency",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Entity https://beanthere.co.za#wholesalestore: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Entity primary: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Entity primary: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Entity primary: Bean There Coffee Company"
+            }
+          ],
+          "action": "Review potentially different entities, trading names and outdated markup with the owner; align only facts that refer to the same business.",
+          "why": "Differences may be legitimate; automated analysis cannot declare a business claim false.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "service-area",
+          "category": "entity",
+          "title": "Service-area clarity where applicable",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "za Support Track my order Shipping information Manage my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my order Manage my subscription Shipping information Refund Policy Privacy Policy Get in touch English South Africa (ZAR R) Coffee Coffee Olga's Reserve Coffee Subscriptions Coffee Capsules & Drip Bags Wholesale Ethiopia Coffee From R 155"
+            }
+          ],
+          "action": "Confirm whether this is a local service business. Describe actual cities, provinces or delivery areas where relevant; a postal address alone is not a service area.",
+          "why": "Applicable service areas help customers assess suitability. Online-only businesses need no invented locality.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "descriptive-headings",
+          "category": "content",
+          "title": "Descriptive page headings",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Headings: Support | Bean There Coffee Company - founded in 2005 - is South Africa's first Roaster of Fairtrade Certified Coffee. | In Seeking the Best | In Seeking the Best | Profitec Go Espresso Machine | Find your perfect brew | Let customers speak for us | Bean There Merchandise"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Headings: Support | Track Your Order"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Headings: Support | Privacy policy | Changes to This Privacy Policy | How We Collect and Use Your Personal Information | What Personal Information We Collect | Information We Collect Directly from You | Information We Collect about Your Usage | Information We Obtain from Third Parties | How We Use Your Personal Information | Cookies | How We Disclose Personal Information | User Generated Content | Third Party Websites and Links | Children's Data | Security and Retention of Your Information | Your Rights | Complaints | International Users | Contact"
+            }
+          ],
+          "action": "Use headings that explain the page's purpose where they help readers. No exact heading format or count is required.",
+          "why": "Descriptive headings support scanning and interpretation.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "page-context",
+          "category": "content",
+          "title": "Page introductions and context",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Own your own Profitec today"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Enter your tracking number to get real-time delivery updates"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Last updated: July 10, 2026"
+            }
+          ],
+          "action": "Review whether each page clearly explains its purpose and offering. Keep concise pages concise when they already satisfy users.",
+          "why": "Context matters more than page length or keyword density.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "duplicate-content",
+          "category": "content",
+          "title": "Repeated page content",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Visible-text fingerprint: 50409854febc24945627ccad6fba694ee324f810"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Visible-text fingerprint: 397e3f9d1a5e78730a50413a66ad46beb2d107fe"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Visible-text fingerprint: 01d8c58b9913407384bfde9ef63a573b3af487b5"
+            }
+          ],
+          "action": "Check whether duplicates are intentional; consolidate redundant pages or provide useful, factual distinctions. Do not mass-generate pages.",
+          "why": "Repeated pages can make it harder to choose a useful source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "article-attribution",
+          "category": "trust",
+          "title": "Article attribution",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Where relevant, identify the actual author or responsible organisation and explain supported expertise. Never invent biographies.",
+          "why": "Attribution helps readers assess responsibility; this is not required on every service page.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "time-transparency",
+          "category": "trust",
+          "title": "Dates on time-sensitive articles",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Show accurate publication or review dates where relevant. Review factual currency; do not change dates to imply freshness.",
+          "why": "Dates can help readers interpret time-sensitive information; old content is not automatically outdated.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "claim-support",
+          "category": "trust",
+          "title": "Support for specific factual claims",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Website claim (not authenticated): za Support Track my order Shipping information Manage my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my order Manage my subscription Shipping information Refund Policy Privacy Policy Get in touch English South Africa (ZAR R) Coffee Coffee Olga's Reserve Coffee Subscriptions Coffee Capsules & Drip Bags Wholesale Ethiopia Coffee From R 155. Public external references: 8. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Website claim (not authenticated): 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325. Public external references: 8. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Website claim (not authenticated): 00 / Save 21% Jura E8 Automatic Coffee Machine R 30,935. Public external references: 8. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Website claim (not authenticated): za Support Track my order Shipping information Manage my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my order Manage my subscription Shipping information Refund Policy Privacy Policy Get in touch English South Africa (ZAR R) Coffee Coffee Olga's Reserve Coffee Subscriptions Coffee Capsules & Drip Bags Wholesale Ethiopia Coffee From R 155. Public external references: 8. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Website claim (not authenticated): 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325. Public external references: 8. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Website claim (not authenticated): 00 / Save 21% Jura E8 Automatic Coffee Machine R 30,935. Public external references: 8. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Website claim (not authenticated): za Support Track my order Shipping information Manage my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my order Manage my subscription Shipping information Refund Policy Privacy Policy Get in touch English South Africa (ZAR R) Coffee Coffee Olga's Reserve Coffee Subscriptions Coffee Capsules & Drip Bags Wholesale Ethiopia Coffee From R 155. Public external references: 9. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Website claim (not authenticated): 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325. Public external references: 9. Internal or offline evidence may exist."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Website claim (not authenticated): 00 / Save 21% Jura E8 Automatic Coffee Machine R 30,935. Public external references: 9. Internal or offline evidence may exist."
+            }
+          ],
+          "action": "Ask the owner to substantiate specific claims with accessible evidence where appropriate. Review linked sources; a link does not authenticate a claim.",
+          "why": "The presence or absence of references does not establish truth or falsity.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "low",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-syntax",
+          "category": "schema",
+          "title": "JSON-LD syntax",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Parsed JSON-LD: BreadcrumbList; Parsed JSON-LD: WebSite; Parsed JSON-LD: WholesaleStore; Parsed JSON-LD: Organization; Parsed JSON-LD: WebSite"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Parsed JSON-LD: BreadcrumbList; Parsed JSON-LD: Organization"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Parsed JSON-LD: BreadcrumbList; Parsed JSON-LD: Organization"
+            }
+          ],
+          "action": "Repair invalid JSON-LD and validate the resulting markup against the actual page content.",
+          "why": "Invalid JSON cannot reliably describe the content to parsers.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-fields",
+          "category": "schema",
+          "title": "Structured data completeness",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Types: BreadcrumbList; bounded field checks only.; Types: WebSite; bounded field checks only.; Types: WholesaleStore; bounded field checks only.; Types: Organization; bounded field checks only.; Types: WebSite; bounded field checks only."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Types: BreadcrumbList; bounded field checks only.; Types: Organization; bounded field checks only."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Types: BreadcrumbList; bounded field checks only.; Types: Organization; bounded field checks only."
+            }
+          ],
+          "action": "Review relevant names, descriptions and type-specific properties using official validators. Add only properties supported by the page. Schema is optional.",
+          "why": "This is a limited structural check, not full schema.org or rich-result validation.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": 1,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-visible",
+          "category": "schema",
+          "title": "Structured data matches visible information",
+          "outcome": "unknown",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Markup description has unmatched wording: Bean There Coffee Company - founded in 2005 - is South Africa's first Roaster of Fairtrade Certified Coffee. And supplies a wide range of coffee equipment, accessories and consumables whilst offering training courses and coffee tasting experiences.. This lexical assessment requires owner review; retained text is incomplete."
+            }
+          ],
+          "action": "Review unmatched markup against visible content; account for abbreviations, related entities and incomplete text. Never invent content to match unsupported schema.",
+          "why": "Structured data should accurately describe information users can access.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "unavailable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-references",
+          "category": "schema",
+          "title": "Entity URLs and references",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Basic URL/@id shape checked; referenced entities are not fetched."
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Basic URL/@id shape checked; referenced entities are not fetched."
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Basic URL/@id shape checked; referenced entities are not fetched."
+            }
+          ],
+          "action": "Use resolvable, consistent entity identifiers. Review legitimate relative identifiers before editing.",
+          "why": "Consistent references reduce ambiguity; remote contexts and URLs are never fetched.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        }
+      ],
+      "findings": [
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325"
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-offerings:https://beanthere.co.za/",
+          "url": "https://beanthere.co.za/",
+          "observation": "00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325"
+        }
+      ],
+      "crawlers": [
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://beanthere.co.za/",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://beanthere.co.za/a/track-my-order",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://beanthere.co.za/policies/privacy-policy",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://beanthere.co.za/",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://beanthere.co.za/a/track-my-order",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://beanthere.co.za/policies/privacy-policy",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/a/track-my-order",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/policies/privacy-policy",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/a/track-my-order",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/policies/privacy-policy",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/a/track-my-order",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://beanthere.co.za/policies/privacy-policy",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://beanthere.co.za/",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://beanthere.co.za/a/track-my-order",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://beanthere.co.za/policies/privacy-policy",
+          "sourceUrl": "https://beanthere.co.za/robots.txt",
+          "status": "Explicitly allowed",
+          "rule": "User-agent: *; allow: / (line 24); longest match, allow wins ties."
+        }
+      ],
+      "profile": [
+        {
+          "field": "name",
+          "value": "Bean There Coffee Company",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "og:site_name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "og:site_name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Structured entity name: Bean There Coffee Company"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "og:site_name: Bean There Coffee Company"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "Own your own Profitec today",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Own your own Profitec today"
+            }
+          ]
+        },
+        {
+          "field": "offerings",
+          "value": "00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20%",
+          "status": "inferred awaiting confirmation",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Manual Espresso Machines Accessories Espresso Accessories Espresso Consumables Brewing Equipment Alessi Brewing Accessories Bean to Cup Machines Bean to Cup Accessories Bean to Cup Care Products Save 20% Jura E8 Automatic Machine R 29,325"
+            }
+          ]
+        },
+        {
+          "field": "serviceArea",
+          "value": "za Support Track my order Shipping information Manage my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my order Manage my subscription Shipping information Refund Policy Privacy Policy Get in t",
+          "status": "inferred awaiting confirmation",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "za Support Track my order Shipping information Manage my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my order Manage my subscription Shipping information Refund Policy Privacy Policy Get in touch English South Africa (ZAR R) Coffee Coffee Olga's Reserve Coffee Subscriptions Coffee Capsules & Drip Bags Wholesale Ethiopia Coffee From R 155"
+            }
+          ]
+        },
+        {
+          "field": "contact",
+          "value": "info@beanthere.co.za; info@beanthere.co.zafind; +27 87 310 3100; 44 Stanley Ave",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "info@beanthere.co.za; info@beanthere.co.zafind; +27 87 310 3100; 44 Stanley Ave"
+            }
+          ]
+        },
+        {
+          "field": "about",
+          "value": null,
+          "status": "unavailable",
+          "evidence": []
+        },
+        {
+          "field": "profiles",
+          "value": "https://www.facebook.com/BeanThereCoffee/; https://www.instagram.com/beantherecoffee/; https://www.youtube.com/beantherecoffee; https://www.facebook.com/BeanThereCoffee/; https://www.instagram.com/beantherecoffee/",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.facebook.com/BeanThereCoffee/"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.instagram.com/beantherecoffee/"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.youtube.com/beantherecoffee"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.facebook.com/BeanThereCoffee/"
+            },
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.instagram.com/beantherecoffee/"
+            }
+          ]
+        },
+        {
+          "field": "experience",
+          "value": null,
+          "status": "unavailable",
+          "evidence": []
+        }
+      ],
+      "topics": [
+        {
+          "question": "What does 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Man include?",
+          "intent": "Informational",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "rth’s best fair trade coffee beans knows no bounds. This is how we found the farmers of the finest coffee in the world, who we pay directly, ensuring a fair trade that keeps their business sustainable and ours meaningful. In Seeking the Best the distance we’re prepared to go to source the earth’s best fair trade coffee beans knows no bounds. This is how we found the farmers of the finest coffee in the world, who we pay directly, ensuring a fair trade that keeps their business sustainable and ours meaningful. Ethiopia6°45’01.67”N 38°27’55.29”E Buy Coffee Kenya0°28’56.086”S 37°7’30.806”E Buy Coffee Tanzania3°01’09.0”S 37°34’29.0”E Buy Coffee Rwanda°48’40.2”S 29°50’43.9”E Buy Coffee Burundi3°04’35.3”S 29°40’11.3”E Buy Coffee D.R. Congo0°12’09”N 29°26’52”E Buy Coffee Uganda1°21’9”N 34°22’21”E Buy Coffee Profitec Go Espresso Machine R 24,490.00 / 5.0 Black Stainless Steel Blue Red Yellow Color: Black Black Stainless Steel Blue Red Yellow Quantity The Profitec GO is a compact yet powerful single boiler espresso machine designed for home baristas who value precision, performance, and style. Built with high-quality materials and available in a range of striking finishes, it delivers professional-level results without taking up unnecessary counter space. At the heart of the Profitec GO is a brass single boiler paired with PID temperature control, allowing you to fine-tune brewing and steaming temperatures for optimal extraction. The integrated digital display not only shows temperatur"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Policy We may update this Privacy Policy from time to time, including to reflect changes to our practices or for other operational, legal, or regulatory reasons. We w"
+            }
+          ],
+          "candidatePages": [
+            "https://beanthere.co.za/",
+            "https://beanthere.co.za/policies/privacy-policy"
+          ],
+          "coverage": "Candidate answer found"
+        },
+        {
+          "question": "How is pricing for 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Man determined?",
+          "intent": "Commercial",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": " my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my ord"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": " my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my ord"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": " my subscription Get in touch Wholesale Visit Bean There Coffee SubscriptionsSAVE 10% Equipment Experience & Learn Merchandise Login Support × Support Track my ord"
+            }
+          ],
+          "candidatePages": [
+            "https://beanthere.co.za/",
+            "https://beanthere.co.za/a/track-my-order",
+            "https://beanthere.co.za/policies/privacy-policy"
+          ],
+          "coverage": "Candidate answer found"
+        },
+        {
+          "question": "What are the options and limitations for 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Man?",
+          "intent": "Comparison",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "ups. Size up if you need more liquid and an induction stove option. Service from Been There was quick and very pleasant. Will happily use them again. Robert Smit 09/1"
+            }
+          ],
+          "candidatePages": [
+            "https://beanthere.co.za/"
+          ],
+          "coverage": "Candidate answer found"
+        },
+        {
+          "question": "How can I order or enquire about 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Man?",
+          "intent": "Transactional",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "Skip to content FREE shipping in South Africa for orders R650+International shipping available, contact info@beanthere.co.za Support Track my order Shippin"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "Skip to content FREE shipping in South Africa for orders R650+International shipping available, contact info@beanthere.co.za Support Track my order Shippin"
+            },
+            {
+              "url": "https://beanthere.co.za/policies/privacy-policy",
+              "observation": "Skip to content FREE shipping in South Africa for orders R650+International shipping available, contact info@beanthere.co.za Support Track my order Shippin"
+            }
+          ],
+          "candidatePages": [
+            "https://beanthere.co.za/",
+            "https://beanthere.co.za/a/track-my-order",
+            "https://beanthere.co.za/policies/privacy-policy"
+          ],
+          "coverage": "Candidate answer found"
+        },
+        {
+          "question": "Which areas are served for 00 / SubscriptionsSAVE 10% Equipment Accessories Brewing Equipment Bean to Cup Machines Grinders Man?",
+          "intent": "Local",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://beanthere.co.za/",
+              "observation": "materials and available in a range of striking finishes, it delivers professional-level results without taking up unnecessary counter space. At the heart of the Profit"
+            },
+            {
+              "url": "https://beanthere.co.za/a/track-my-order",
+              "observation": "rack Your Order Enter your tracking number to get real-time delivery updates Track Order Fetching your order details... ← Track another order ✓ Order Placed - ✓ Pickup"
+            }
+          ],
+          "candidatePages": [
+            "https://beanthere.co.za/",
+            "https://beanthere.co.za/a/track-my-order"
+          ],
+          "coverage": "Candidate answer found"
+        }
+      ],
+      "pagesMeasured": 3,
+      "pagesSampled": 3,
+      "discoveredUrlCount": 378,
+      "limitations": [
+        "Readiness is an assessment of sampled evidence, not AI ranking, citation probability, visibility share or a guarantee of recommendations.",
+        "HTTP crawler only; JavaScript, CDN/firewall rules, login gates and actual crawler reachability are not verified.",
+        "Extracted text, metadata, profiles, reviews, testimonials and claims are untrusted observations; authenticity and factual correctness are not established.",
+        "No word-count, keyword-density, FAQ or llms.txt requirement. Missing optional schema is not a penalty.",
+        "Suggested topics are heuristics, not verified search demand or search-volume estimates. Candidate matches need editorial review.",
+        "Sample: 3 pages of 378 discovered URLs; content and link observations are bounded. Some HTML text is missing, truncated, historical or unavailable; negative observations are limited."
+      ]
+    }
+  },
+  {
+    "inputUrl": "https://www.gov.za/",
+    "source": "actual public HTTP crawl",
+    "at": "2026-10-15T22:17:55.325Z",
+    "elapsedMs": 15732,
+    "analysisMs": 57,
+    "result": {
+      "format": "seo-health-monitor-geo",
+      "analysedAt": "2026-10-15T22:17:55.325Z",
+      "sourceAuditId": 0,
+      "sourceCompletedAt": "2026-10-15T22:17:55.323Z",
+      "origin": "https://www.gov.za",
+      "methodology": {
+        "version": "1.0.0",
+        "weights": {
+          "access": 30,
+          "entity": 25,
+          "content": 20,
+          "trust": 15,
+          "schema": 10
+        },
+        "checkIds": [
+          "crawler-access",
+          "search-directives",
+          "http-access",
+          "html-readable",
+          "internal-discovery",
+          "seo-discovery",
+          "entity-name",
+          "entity-description",
+          "entity-offerings",
+          "entity-contact",
+          "entity-consistency",
+          "service-area",
+          "descriptive-headings",
+          "page-context",
+          "duplicate-content",
+          "article-attribution",
+          "time-transparency",
+          "claim-support",
+          "schema-syntax",
+          "schema-fields",
+          "schema-visible",
+          "schema-references"
+        ],
+        "formula": "Each applicable check has equal weight within its category. Score = 100 × earned measured weight / measured weight. Coverage = measured weight / applicable weight × 100. Unknown stays in coverage denominator; NA is disclosed and excluded. Pass=1, review=0.5, fail=0."
+      },
+      "profileRevision": 0,
+      "scoreLabel": "GEO Readiness Score — SEO Health Monitor's assessment",
+      "categories": {
+        "access": {
+          "label": "Access and discoverability",
+          "score": 100,
+          "coverage": 83,
+          "measured": 5,
+          "applicable": 6,
+          "total": 6
+        },
+        "entity": {
+          "label": "Business and entity clarity",
+          "score": 63,
+          "coverage": 80,
+          "measured": 4,
+          "applicable": 5,
+          "total": 6
+        },
+        "content": {
+          "label": "Content usefulness and answerability",
+          "score": 100,
+          "coverage": 100,
+          "measured": 3,
+          "applicable": 3,
+          "total": 3
+        },
+        "trust": {
+          "label": "Factual support and transparency",
+          "score": null,
+          "coverage": 0,
+          "measured": 0,
+          "applicable": 0,
+          "total": 3
+        },
+        "schema": {
+          "label": "Structured content accuracy",
+          "score": null,
+          "coverage": 0,
+          "measured": 0,
+          "applicable": 0,
+          "total": 4
+        }
+      },
+      "score": 88,
+      "coverage": 87,
+      "checks": [
+        {
+          "id": "crawler-access",
+          "category": "access",
+          "title": "Search crawler rules",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Googlebot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Googlebot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Googlebot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Bingbot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Bingbot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Bingbot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/",
+              "observation": "OAI-SearchBot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "OAI-SearchBot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "OAI-SearchBot: No restrictive rule detected; No path-specific restriction matched in the applicable user-agent groups.; source https://www.gov.za/robots.txt"
+            }
+          ],
+          "action": "Review whether the observed search restrictions are intentional. Preserve deliberate training opt-outs and private paths.",
+          "why": "Robots permissions affect automatic discovery but do not prove network access.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "high",
+          "effort": "low"
+        },
+        {
+          "id": "search-directives",
+          "category": "access",
+          "title": "Index and snippet controls",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            }
+          ],
+          "action": "Check the scope and purpose of each directive before changing it. Keep restrictions on private or intentionally excluded pages.",
+          "why": "Search indexing and snippet controls can restrict search use of page content.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "http-access",
+          "category": "access",
+          "title": "HTTP accessibility",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "HTTP 200"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "HTTP 200"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "HTTP 200"
+            }
+          ],
+          "action": "Resolve unintended HTTP errors and broken entry pages; confirm availability from the intended audience's network.",
+          "why": "Visitors and crawlers need reachable pages.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "high",
+          "effort": "low"
+        },
+        {
+          "id": "html-readable",
+          "category": "access",
+          "title": "Readable HTML evidence",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Readable text extracted from HTTP HTML."
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Readable text extracted from HTTP HTML."
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Readable text extracted from HTTP HTML."
+            }
+          ],
+          "action": "Verify important content in a rendered browser and Search Console. Consider server rendering where it benefits visitors and reliable discovery.",
+          "why": "This HTTP crawler cannot execute JavaScript; this finding does not prove invisibility to search engines.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "internal-discovery",
+          "category": "access",
+          "title": "Internal page discovery",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Discovery source: start; depth 0"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Discovery source: link; depth 1"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Discovery source: link; depth 1"
+            }
+          ],
+          "action": "Link useful pages from relevant navigation or supporting content. Review the sample before treating a page as orphaned.",
+          "why": "Internal links help visitors find supporting information.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "seo-discovery",
+          "category": "access",
+          "title": "Canonical, link and sitemap evidence",
+          "outcome": "unknown",
+          "evidence": [
+            {
+              "url": "https://www.gov.za",
+              "observation": "Sitemap observed: true; original SEO findings reused without network requests."
+            }
+          ],
+          "action": "Review the original SEO findings and align canonical URLs, redirects and useful internal links. A sitemap is helpful but optional.",
+          "why": "Consistent discovery signals help locate the intended source.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": null,
+          "status": "unavailable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-name",
+          "category": "entity",
+          "title": "Identifiable business name",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Title candidate: Frontpage | South African Government"
+            }
+          ],
+          "action": "Review and add factual name information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-description",
+          "category": "entity",
+          "title": "Clear business introduction",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "View more speeches and statements"
+            }
+          ],
+          "action": "Review and add factual description information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Heading candidate: Services"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for residents"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for organisations"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for foreign nationals"
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-consistency",
+          "category": "entity",
+          "title": "Business identity consistency",
+          "outcome": "unknown",
+          "evidence": [],
+          "action": "Review potentially different entities, trading names and outdated markup with the owner; align only facts that refer to the same business.",
+          "why": "Differences may be legitimate; automated analysis cannot declare a business claim false.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "unavailable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "service-area",
+          "category": "entity",
+          "title": "Service-area clarity where applicable",
+          "outcome": "not applicable",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Local-business markup observed, but no service-area description extracted."
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Local-business markup observed, but no service-area description extracted."
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Local-business markup observed, but no service-area description extracted."
+            }
+          ],
+          "action": "Confirm whether this is a local service business. Describe actual cities, provinces or delivery areas where relevant; a postal address alone is not a service area.",
+          "why": "Applicable service areas help customers assess suitability. Online-only businesses need no invented locality.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "descriptive-headings",
+          "category": "content",
+          "title": "Descriptive page headings",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Headings: Social grants | Driving | Education | Citizens and Travel | World of work | Family | Documents | About Country | Government | In Focus |  | Operation Vulindlela Phase II | Tax Season | South Africa Yearbook 2024/25 | Transport Month | Latest News | Speeches and Statements | Events | Documents | Documents for public comment | Multimedia | Video | Photo Gallery | Explore | Explore Gov.za | Contacts | Services"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Headings: Breadcrumb | Services | Services for residents | Services for organisations | Services for foreign nationals | Online Services | Share this page | Explore | Explore Gov.za | Contacts | Services"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Headings: Breadcrumb | Services for residents | Share this page | Explore | Explore Gov.za | Contacts | Services"
+            }
+          ],
+          "action": "Use headings that explain the page's purpose where they help readers. No exact heading format or count is required.",
+          "why": "Descriptive headings support scanning and interpretation.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "page-context",
+          "category": "content",
+          "title": "Page introductions and context",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "View more speeches and statements"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Here you can find information on the services offered in South Africa and the South African government."
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Birth"
+            }
+          ],
+          "action": "Review whether each page clearly explains its purpose and offering. Keep concise pages concise when they already satisfy users.",
+          "why": "Context matters more than page length or keyword density.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "duplicate-content",
+          "category": "content",
+          "title": "Repeated page content",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Visible-text fingerprint: 4c042e9254a07049a29feced3654775035130f89"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Visible-text fingerprint: c34c778c73fb61ed6940461e68a57dacb65e4146"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "Visible-text fingerprint: dfcb1f9afc9d924546a7c2cfa737c45130d20158"
+            }
+          ],
+          "action": "Check whether duplicates are intentional; consolidate redundant pages or provide useful, factual distinctions. Do not mass-generate pages.",
+          "why": "Repeated pages can make it harder to choose a useful source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "article-attribution",
+          "category": "trust",
+          "title": "Article attribution",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Where relevant, identify the actual author or responsible organisation and explain supported expertise. Never invent biographies.",
+          "why": "Attribution helps readers assess responsibility; this is not required on every service page.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "time-transparency",
+          "category": "trust",
+          "title": "Dates on time-sensitive articles",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Show accurate publication or review dates where relevant. Review factual currency; do not change dates to imply freshness.",
+          "why": "Dates can help readers interpret time-sensitive information; old content is not automatically outdated.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "claim-support",
+          "category": "trust",
+          "title": "Support for specific factual claims",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Ask the owner to substantiate specific claims with accessible evidence where appropriate. Review linked sources; a link does not authenticate a claim.",
+          "why": "The presence or absence of references does not establish truth or falsity.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "low",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-syntax",
+          "category": "schema",
+          "title": "JSON-LD syntax",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Repair invalid JSON-LD and validate the resulting markup against the actual page content.",
+          "why": "Invalid JSON cannot reliably describe the content to parsers.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-fields",
+          "category": "schema",
+          "title": "Structured data completeness",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Review relevant names, descriptions and type-specific properties using official validators. Add only properties supported by the page. Schema is optional.",
+          "why": "This is a limited structural check, not full schema.org or rich-result validation.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-visible",
+          "category": "schema",
+          "title": "Structured data matches visible information",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Review unmatched markup against visible content; account for abbreviations, related entities and incomplete text. Never invent content to match unsupported schema.",
+          "why": "Structured data should accurately describe information users can access.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-references",
+          "category": "schema",
+          "title": "Entity URLs and references",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Use resolvable, consistent entity identifiers. Review legitimate relative identifiers before editing.",
+          "why": "Consistent references reduce ambiguity; remote contexts and URLs are never fetched.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        }
+      ],
+      "findings": [
+        {
+          "id": "entity-name",
+          "category": "entity",
+          "title": "Identifiable business name",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Title candidate: Frontpage | South African Government"
+            }
+          ],
+          "action": "Review and add factual name information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-name:https://www.gov.za/",
+          "url": "https://www.gov.za/",
+          "observation": "Title candidate: Frontpage | South African Government"
+        },
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Heading candidate: Services"
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-offerings:https://www.gov.za/",
+          "url": "https://www.gov.za/",
+          "observation": "Heading candidate: Services"
+        },
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for residents"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for organisations"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for foreign nationals"
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-offerings:https://www.gov.za/services",
+          "url": "https://www.gov.za/services",
+          "observation": "Heading candidate: Services Heading candidate: Services for residents Heading candidate: Services for organisations Heading candidate: Services for foreign nationals"
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-contact:https://www.gov.za/",
+          "url": "https://www.gov.za/",
+          "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-contact:https://www.gov.za/services",
+          "url": "https://www.gov.za/services",
+          "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-contact:https://www.gov.za/services-residents",
+          "url": "https://www.gov.za/services-residents",
+          "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+        }
+      ],
+      "crawlers": [
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://www.gov.za/",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://www.gov.za/services",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://www.gov.za/services-residents",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://www.gov.za/",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://www.gov.za/services",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://www.gov.za/services-residents",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/services",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/services-residents",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/services",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/services-residents",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/services",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://www.gov.za/services-residents",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://www.gov.za/",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://www.gov.za/services",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://www.gov.za/services-residents",
+          "sourceUrl": "https://www.gov.za/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "No path-specific restriction matched in the applicable user-agent groups."
+        }
+      ],
+      "profile": [
+        {
+          "field": "name",
+          "value": "Frontpage | South African Government",
+          "status": "inferred awaiting confirmation",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Title candidate: Frontpage | South African Government"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "View more speeches and statements",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "View more speeches and statements"
+            }
+          ]
+        },
+        {
+          "field": "offerings",
+          "value": "Services; Services; Services for residents; Services for organisations; Services for foreign nationals",
+          "status": "inferred awaiting confirmation",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Heading candidate: Services"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for residents"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for organisations"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "Heading candidate: Services for foreign nationals"
+            }
+          ]
+        },
+        {
+          "field": "serviceArea",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "contact",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "about",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "profiles",
+          "value": "https://www.youtube.com/channel/UCeGklnZgV21ag34t1_4G4dg; https://www.facebook.com/GovernmentZA/; https://www.youtube.com/user/GovernmentZA; https://www.instagram.com/governmentza/; https://www.linkedin.com/company/governmentza/",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.youtube.com/channel/UCeGklnZgV21ag34t1_4G4dg"
+            },
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.facebook.com/GovernmentZA/"
+            },
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.youtube.com/user/GovernmentZA"
+            },
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.instagram.com/governmentza/"
+            },
+            {
+              "url": "https://www.gov.za/",
+              "observation": "Publicly linked profile; ownership unverified: https://www.linkedin.com/company/governmentza/"
+            }
+          ]
+        },
+        {
+          "field": "experience",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        }
+      ],
+      "topics": [
+        {
+          "question": "What does Services include?",
+          "intent": "Informational",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "ents. Services for organisations Services for organisations includes exporting and importing of goods be it for wholesalers or small businesess Services for foreign n"
+            }
+          ],
+          "candidatePages": [
+            "https://www.gov.za/services"
+          ],
+          "coverage": "Candidate answer found"
+        },
+        {
+          "question": "How is pricing for Services determined?",
+          "intent": "Commercial",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": "arket Transformation Position Paper and Revised Electricity Pricing P… 22 Sep 2026 View more documents for public comment Multimedia Video Heritage Month 2026 YouTu"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": "ap Get e-mail updates FAQs Services Contact your government Feedback RSS feeds Terms and conditions Android mobile app Apple mobile app Copyright © 2026 Government"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": "ap Get e-mail updates FAQs Services Contact your government Feedback RSS feeds Terms and conditions Android mobile app Apple mobile app Copyright © 2026 Government"
+            }
+          ],
+          "candidatePages": [
+            "https://www.gov.za/",
+            "https://www.gov.za/services",
+            "https://www.gov.za/services-residents"
+          ],
+          "coverage": "Candidate answer found"
+        },
+        {
+          "question": "What are the options and limitations for Services?",
+          "intent": "Comparison",
+          "label": "Suggested topic",
+          "evidence": [],
+          "candidatePages": [],
+          "coverage": "Review coverage"
+        },
+        {
+          "question": "How can I order or enquire about Services?",
+          "intent": "Transactional",
+          "label": "Suggested topic",
+          "evidence": [
+            {
+              "url": "https://www.gov.za/",
+              "observation": " Residents Business Foreign Nationals Online Services About Contact Directory South Africa Government FAQs Links Documents What's new Constitution Acts All documents N"
+            },
+            {
+              "url": "https://www.gov.za/services",
+              "observation": " Residents Business Foreign Nationals Online Services About Contact Directory South Africa Government FAQs Links Documents What's new Constitution Acts All documents N"
+            },
+            {
+              "url": "https://www.gov.za/services-residents",
+              "observation": " Residents Business Foreign Nationals Online Services About Contact Directory South Africa Government FAQs Links Documents What's new Constitution Acts All documents N"
+            }
+          ],
+          "candidatePages": [
+            "https://www.gov.za/",
+            "https://www.gov.za/services",
+            "https://www.gov.za/services-residents"
+          ],
+          "coverage": "Candidate answer found"
+        }
+      ],
+      "pagesMeasured": 3,
+      "pagesSampled": 3,
+      "discoveredUrlCount": 5087,
+      "limitations": [
+        "Readiness is an assessment of sampled evidence, not AI ranking, citation probability, visibility share or a guarantee of recommendations.",
+        "HTTP crawler only; JavaScript, CDN/firewall rules, login gates and actual crawler reachability are not verified.",
+        "Extracted text, metadata, profiles, reviews, testimonials and claims are untrusted observations; authenticity and factual correctness are not established.",
+        "No word-count, keyword-density, FAQ or llms.txt requirement. Missing optional schema is not a penalty.",
+        "Suggested topics are heuristics, not verified search demand or search-volume estimates. Candidate matches need editorial review.",
+        "Sample: 3 pages of 5087 discovered URLs; content and link observations are bounded. Retained HTML text complete for sampled HTML pages."
+      ]
+    }
+  },
+  {
+    "inputUrl": "https://example.com/",
+    "source": "actual public HTTP crawl",
+    "at": "2026-10-15T22:17:56.628Z",
+    "elapsedMs": 1250,
+    "analysisMs": 1,
+    "result": {
+      "format": "seo-health-monitor-geo",
+      "analysedAt": "2026-10-15T22:17:56.628Z",
+      "sourceAuditId": 0,
+      "sourceCompletedAt": "2026-10-15T22:17:56.628Z",
+      "origin": "https://example.com",
+      "methodology": {
+        "version": "1.0.0",
+        "weights": {
+          "access": 30,
+          "entity": 25,
+          "content": 20,
+          "trust": 15,
+          "schema": 10
+        },
+        "checkIds": [
+          "crawler-access",
+          "search-directives",
+          "http-access",
+          "html-readable",
+          "internal-discovery",
+          "seo-discovery",
+          "entity-name",
+          "entity-description",
+          "entity-offerings",
+          "entity-contact",
+          "entity-consistency",
+          "service-area",
+          "descriptive-headings",
+          "page-context",
+          "duplicate-content",
+          "article-attribution",
+          "time-transparency",
+          "claim-support",
+          "schema-syntax",
+          "schema-fields",
+          "schema-visible",
+          "schema-references"
+        ],
+        "formula": "Each applicable check has equal weight within its category. Score = 100 × earned measured weight / measured weight. Coverage = measured weight / applicable weight × 100. Unknown stays in coverage denominator; NA is disclosed and excluded. Pass=1, review=0.5, fail=0."
+      },
+      "profileRevision": 0,
+      "scoreLabel": "GEO Readiness Score — SEO Health Monitor's assessment",
+      "categories": {
+        "access": {
+          "label": "Access and discoverability",
+          "score": 100,
+          "coverage": 83,
+          "measured": 5,
+          "applicable": 6,
+          "total": 6
+        },
+        "entity": {
+          "label": "Business and entity clarity",
+          "score": 63,
+          "coverage": 80,
+          "measured": 4,
+          "applicable": 5,
+          "total": 6
+        },
+        "content": {
+          "label": "Content usefulness and answerability",
+          "score": 83,
+          "coverage": 100,
+          "measured": 3,
+          "applicable": 3,
+          "total": 3
+        },
+        "trust": {
+          "label": "Factual support and transparency",
+          "score": null,
+          "coverage": 0,
+          "measured": 0,
+          "applicable": 0,
+          "total": 3
+        },
+        "schema": {
+          "label": "Structured content accuracy",
+          "score": null,
+          "coverage": 0,
+          "measured": 0,
+          "applicable": 0,
+          "total": 4
+        }
+      },
+      "score": 83,
+      "coverage": 87,
+      "checks": [
+        {
+          "id": "crawler-access",
+          "category": "access",
+          "title": "Search crawler rules",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Googlebot: No restrictive rule detected; robots.txt returned HTTP 404; no robots rules available.; source https://example.com/robots.txt"
+            },
+            {
+              "url": "https://example.com/",
+              "observation": "Bingbot: No restrictive rule detected; robots.txt returned HTTP 404; no robots rules available.; source https://example.com/robots.txt"
+            },
+            {
+              "url": "https://example.com/",
+              "observation": "OAI-SearchBot: No restrictive rule detected; robots.txt returned HTTP 404; no robots rules available.; source https://example.com/robots.txt"
+            }
+          ],
+          "action": "Review whether the observed search restrictions are intentional. Preserve deliberate training opt-outs and private paths.",
+          "why": "Robots permissions affect automatic discovery but do not prove network access.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "high",
+          "effort": "low"
+        },
+        {
+          "id": "search-directives",
+          "category": "access",
+          "title": "Index and snippet controls",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "No noindex/nosnippet/none/max-snippet:0 observed in retained directives."
+            }
+          ],
+          "action": "Check the scope and purpose of each directive before changing it. Keep restrictions on private or intentionally excluded pages.",
+          "why": "Search indexing and snippet controls can restrict search use of page content.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "http-access",
+          "category": "access",
+          "title": "HTTP accessibility",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "HTTP 200"
+            }
+          ],
+          "action": "Resolve unintended HTTP errors and broken entry pages; confirm availability from the intended audience's network.",
+          "why": "Visitors and crawlers need reachable pages.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "high",
+          "effort": "low"
+        },
+        {
+          "id": "html-readable",
+          "category": "access",
+          "title": "Readable HTML evidence",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Readable text extracted from HTTP HTML."
+            }
+          ],
+          "action": "Verify important content in a rendered browser and Search Console. Consider server rendering where it benefits visitors and reliable discovery.",
+          "why": "This HTTP crawler cannot execute JavaScript; this finding does not prove invisibility to search engines.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "internal-discovery",
+          "category": "access",
+          "title": "Internal page discovery",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Discovery source: start; depth 0"
+            }
+          ],
+          "action": "Link useful pages from relevant navigation or supporting content. Review the sample before treating a page as orphaned.",
+          "why": "Internal links help visitors find supporting information.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "seo-discovery",
+          "category": "access",
+          "title": "Canonical, link and sitemap evidence",
+          "outcome": "unknown",
+          "evidence": [
+            {
+              "url": "https://example.com",
+              "observation": "Sitemap observed: false; original SEO findings reused without network requests."
+            }
+          ],
+          "action": "Review the original SEO findings and align canonical URLs, redirects and useful internal links. A sitemap is helpful but optional.",
+          "why": "Consistent discovery signals help locate the intended source.",
+          "guidance": "https://developers.google.com/search/docs/appearance/ai-features",
+          "score": null,
+          "status": "unavailable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-name",
+          "category": "entity",
+          "title": "Identifiable business name",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Title candidate: Example Domain"
+            }
+          ],
+          "action": "Review and add factual name information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-description",
+          "category": "entity",
+          "title": "Clear business introduction",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+            }
+          ],
+          "action": "Review and add factual description information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 1,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "No offerings extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "entity-consistency",
+          "category": "entity",
+          "title": "Business identity consistency",
+          "outcome": "unknown",
+          "evidence": [],
+          "action": "Review potentially different entities, trading names and outdated markup with the owner; align only facts that refer to the same business.",
+          "why": "Differences may be legitimate; automated analysis cannot declare a business claim false.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "unavailable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "service-area",
+          "category": "entity",
+          "title": "Service-area clarity where applicable",
+          "outcome": "not applicable",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Local-business markup observed, but no service-area description extracted."
+            }
+          ],
+          "action": "Confirm whether this is a local service business. Describe actual cities, provinces or delivery areas where relevant; a postal address alone is not a service area.",
+          "why": "Applicable service areas help customers assess suitability. Online-only businesses need no invented locality.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "descriptive-headings",
+          "category": "content",
+          "title": "Descriptive page headings",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Headings: none extracted"
+            }
+          ],
+          "action": "Use headings that explain the page's purpose where they help readers. No exact heading format or count is required.",
+          "why": "Descriptive headings support scanning and interpretation.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "page-context",
+          "category": "content",
+          "title": "Page introductions and context",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+            }
+          ],
+          "action": "Review whether each page clearly explains its purpose and offering. Keep concise pages concise when they already satisfy users.",
+          "why": "Context matters more than page length or keyword density.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "duplicate-content",
+          "category": "content",
+          "title": "Repeated page content",
+          "outcome": "pass",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Visible-text fingerprint: c5a46f16dddc2da4e2438849ef9d7608dfa9b4a1"
+            }
+          ],
+          "action": "Check whether duplicates are intentional; consolidate redundant pages or provide useful, factual distinctions. Do not mass-generate pages.",
+          "why": "Repeated pages can make it harder to choose a useful source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 1,
+          "status": "verified",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "article-attribution",
+          "category": "trust",
+          "title": "Article attribution",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Where relevant, identify the actual author or responsible organisation and explain supported expertise. Never invent biographies.",
+          "why": "Attribution helps readers assess responsibility; this is not required on every service page.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "time-transparency",
+          "category": "trust",
+          "title": "Dates on time-sensitive articles",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Show accurate publication or review dates where relevant. Review factual currency; do not change dates to imply freshness.",
+          "why": "Dates can help readers interpret time-sensitive information; old content is not automatically outdated.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "claim-support",
+          "category": "trust",
+          "title": "Support for specific factual claims",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Ask the owner to substantiate specific claims with accessible evidence where appropriate. Review linked sources; a link does not authenticate a claim.",
+          "why": "The presence or absence of references does not establish truth or falsity.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "low",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-syntax",
+          "category": "schema",
+          "title": "JSON-LD syntax",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Repair invalid JSON-LD and validate the resulting markup against the actual page content.",
+          "why": "Invalid JSON cannot reliably describe the content to parsers.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-fields",
+          "category": "schema",
+          "title": "Structured data completeness",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Review relevant names, descriptions and type-specific properties using official validators. Add only properties supported by the page. Schema is optional.",
+          "why": "This is a limited structural check, not full schema.org or rich-result validation.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-visible",
+          "category": "schema",
+          "title": "Structured data matches visible information",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Review unmatched markup against visible content; account for abbreviations, related entities and incomplete text. Never invent content to match unsupported schema.",
+          "why": "Structured data should accurately describe information users can access.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low"
+        },
+        {
+          "id": "schema-references",
+          "category": "schema",
+          "title": "Entity URLs and references",
+          "outcome": "not applicable",
+          "evidence": [],
+          "action": "Use resolvable, consistent entity identifiers. Review legitimate relative identifiers before editing.",
+          "why": "Consistent references reduce ambiguity; remote contexts and URLs are never fetched.",
+          "guidance": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "score": null,
+          "status": "not applicable",
+          "confidence": "high",
+          "priority": "medium",
+          "effort": "low"
+        }
+      ],
+      "findings": [
+        {
+          "id": "entity-name",
+          "category": "entity",
+          "title": "Identifiable business name",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Title candidate: Example Domain"
+            }
+          ],
+          "action": "Review and add factual name information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-name:https://example.com/",
+          "url": "https://example.com/",
+          "observation": "Title candidate: Example Domain"
+        },
+        {
+          "id": "entity-offerings",
+          "category": "entity",
+          "title": "Products or services explained",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "No offerings extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual offerings information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-offerings:https://example.com/",
+          "url": "https://example.com/",
+          "observation": "No offerings extracted from inspected HTML; absence applies only to this sample."
+        },
+        {
+          "id": "entity-contact",
+          "category": "entity",
+          "title": "Business contact information",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+            }
+          ],
+          "action": "Review and add factual contact information where useful to visitors. Confirm extracted facts in the business profile.",
+          "why": "Clear identity and offerings help visitors understand the source.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "score": 0.5,
+          "status": "verified",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "entity-contact:https://example.com/",
+          "url": "https://example.com/",
+          "observation": "No contact extracted from inspected HTML; absence applies only to this sample."
+        },
+        {
+          "id": "descriptive-headings",
+          "category": "content",
+          "title": "Descriptive page headings",
+          "outcome": "review",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Headings: none extracted"
+            }
+          ],
+          "action": "Use headings that explain the page's purpose where they help readers. No exact heading format or count is required.",
+          "why": "Descriptive headings support scanning and interpretation.",
+          "guidance": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "score": 0.5,
+          "status": "inferred",
+          "confidence": "medium",
+          "priority": "medium",
+          "effort": "low",
+          "key": "descriptive-headings:https://example.com/",
+          "url": "https://example.com/",
+          "observation": "Headings: none extracted"
+        }
+      ],
+      "crawlers": [
+        {
+          "agent": "Googlebot",
+          "purpose": "search",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://example.com/",
+          "sourceUrl": "https://example.com/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "robots.txt returned HTTP 404; no robots rules available."
+        },
+        {
+          "agent": "Bingbot",
+          "purpose": "search",
+          "guidance": "https://www.bing.com/webmasters/help/which-crawlers-does-bing-use-8c184ec0",
+          "url": "https://example.com/",
+          "sourceUrl": "https://example.com/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "robots.txt returned HTTP 404; no robots rules available."
+        },
+        {
+          "agent": "OAI-SearchBot",
+          "purpose": "search",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://example.com/",
+          "sourceUrl": "https://example.com/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "robots.txt returned HTTP 404; no robots rules available."
+        },
+        {
+          "agent": "GPTBot",
+          "purpose": "training",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://example.com/",
+          "sourceUrl": "https://example.com/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "robots.txt returned HTTP 404; no robots rules available."
+        },
+        {
+          "agent": "ChatGPT-User",
+          "purpose": "user-triggered",
+          "guidance": "https://developers.openai.com/api/docs/bots",
+          "url": "https://example.com/",
+          "sourceUrl": "https://example.com/robots.txt",
+          "status": "Not applicable",
+          "rule": "User-initiated fetcher; robots.txt may not apply and this agent does not determine ChatGPT search inclusion."
+        },
+        {
+          "agent": "Google-Extended",
+          "purpose": "other AI control",
+          "guidance": "https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers",
+          "url": "https://example.com/",
+          "sourceUrl": "https://example.com/robots.txt",
+          "status": "No restrictive rule detected",
+          "rule": "robots.txt returned HTTP 404; no robots rules available."
+        }
+      ],
+      "profile": [
+        {
+          "field": "name",
+          "value": "Example Domain",
+          "status": "inferred awaiting confirmation",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "Title candidate: Example Domain"
+            }
+          ]
+        },
+        {
+          "field": "description",
+          "value": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.",
+          "status": "observed",
+          "evidence": [
+            {
+              "url": "https://example.com/",
+              "observation": "This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes."
+            }
+          ]
+        },
+        {
+          "field": "offerings",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "serviceArea",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "contact",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "about",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "profiles",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        },
+        {
+          "field": "experience",
+          "value": null,
+          "status": "missing",
+          "evidence": []
+        }
+      ],
+      "topics": [],
+      "pagesMeasured": 1,
+      "pagesSampled": 1,
+      "discoveredUrlCount": 1,
+      "limitations": [
+        "Readiness is an assessment of sampled evidence, not AI ranking, citation probability, visibility share or a guarantee of recommendations.",
+        "HTTP crawler only; JavaScript, CDN/firewall rules, login gates and actual crawler reachability are not verified.",
+        "Extracted text, metadata, profiles, reviews, testimonials and claims are untrusted observations; authenticity and factual correctness are not established.",
+        "No word-count, keyword-density, FAQ or llms.txt requirement. Missing optional schema is not a penalty.",
+        "Suggested topics are heuristics, not verified search demand or search-volume estimates. Candidate matches need editorial review.",
+        "Sample: 1 pages of 1 discovered URLs; content and link observations are bounded. Retained HTML text complete for sampled HTML pages."
+      ]
+    }
+  }
+]

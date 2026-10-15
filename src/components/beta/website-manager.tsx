@@ -97,6 +97,7 @@ function WebsiteItem({ site }: { site: WebsiteRow }) {
         <p className="truncate font-mono text-xs text-muted-foreground">{site.url}</p>
       </div>
       <div className="flex flex-wrap items-center gap-1">
+        <Link href={`/beta/geo?website=${site.id}`} className={buttonVariants({ size: "sm", variant: "outline" })}>GEO Readiness</Link>
         {site.activeAuditId ? (
           <Link href={`/beta/audits/${site.activeAuditId}`} className={buttonVariants({ size: "sm", variant: "outline" })}><Loader2 className="animate-spin" />Audit running</Link>
         ) : (

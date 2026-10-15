@@ -5,7 +5,7 @@ import { assessScore } from "@/lib/audit/scoring";
 import { CATEGORY_LABELS } from "@/lib/audit/types";
 import type { ReportSearchConsole } from "./search-summary";
 
-function csvCell(value: unknown): string {
+export function csvCell(value: unknown): string {
   const text = value === null || value === undefined ? "" : Array.isArray(value) ? value.join(" | ") : String(value);
   // Neutralise spreadsheet formula injection from crawled content.
   const safe = /^[=+\-@\t\r]/.test(text) ? `'${text}` : text;
@@ -24,6 +24,7 @@ export function auditToJson(full: FullAudit, extras: { searchConsole?: ReportSea
   const { audit, meta, checks, issues, pages, performance } = full;
   return {
     generator: "SEO Health Monitor",
+    geoReadiness: full.geo ?? null,
     audit: {
       id: audit.id,
       inputUrl: audit.inputUrl,

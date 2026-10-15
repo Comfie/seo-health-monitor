@@ -8,7 +8,7 @@ export interface RobotsRules {
   isAllowed(url: string): boolean;
 }
 
-export function parseRobots(robotsUrl: string, content: string, status: number | null): RobotsRules {
+export function parseRobots(robotsUrl: string, content: string, status: number | null, truncated = false): RobotsRules {
   const parser = robotsParser(robotsUrl, content);
   const origin = new URL(robotsUrl).origin;
   const home = `${origin}/`;
@@ -16,7 +16,8 @@ export function parseRobots(robotsUrl: string, content: string, status: number |
     url: robotsUrl,
     status,
     found: true,
-    content: content.slice(0, 20_000),
+    content: content.slice(0, 500_000),
+    truncated: truncated || content.length > 500_000,
     sitemaps: parser.getSitemaps(),
     crawlDelay: parser.getCrawlDelay(ROBOTS_USER_AGENT) ?? undefined,
     blocksAllForGoogle: parser.isAllowed(home, "Googlebot") === false,
@@ -55,5 +56,5 @@ export async function fetchRobots(origin: string, timeoutMs: number): Promise<Ro
   if (/text\/html/i.test(type) && /<html/i.test(text)) {
     return empty(false, "robots.txt returned an HTML page instead of a plain-text file");
   }
-  return parseRobots(robotsUrl, text, res.status);
+  return parseRobots(robotsUrl, text, res.status, res.truncated);
 }

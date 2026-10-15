@@ -61,12 +61,13 @@ export function customerAudits(db: SaasDb, context: TenantContext, settings: Lim
     const audit = await auditRow(id);
     if (audit.status !== "completed") throw new AuditStateError("This audit has not completed yet.");
     const by = (t: typeof schema.pages | typeof schema.checks | typeof schema.issues | typeof schema.performanceResults) => and(eq(t.tenantId, tenantId), eq(t.auditId, id));
-    const [[site], checks, issues, pages, performance] = await Promise.all([
+    const [[site], checks, issues, pages, performance, [geo]] = await Promise.all([
       db.select().from(schema.sites).where(and(eq(schema.sites.tenantId, tenantId), eq(schema.sites.id, audit.siteId))),
       db.select().from(schema.checks).where(by(schema.checks)).orderBy(asc(schema.checks.id)),
       db.select().from(schema.issues).where(by(schema.issues)),
       db.select().from(schema.pages).where(by(schema.pages)).orderBy(asc(schema.pages.depth), asc(schema.pages.id)),
       db.select().from(schema.performanceResults).where(by(schema.performanceResults)).orderBy(asc(schema.performanceResults.id)),
+      db.select({ result: schema.geoAssessments.result }).from(schema.geoAssessments).where(and(eq(schema.geoAssessments.tenantId, tenantId), eq(schema.geoAssessments.sourceAuditId, id))).orderBy(desc(schema.geoAssessments.id)).limit(1),
     ]);
     if (!site) throw new AccessDeniedError();
     issues.sort((a, b) => b.priorityScore - a.priorityScore || SEVERITY_RANK[a.severity] - SEVERITY_RANK[b.severity] || a.url.localeCompare(b.url));
@@ -75,6 +76,7 @@ export function customerAudits(db: SaasDb, context: TenantContext, settings: Lim
     const bare = <T extends { tenantId: string }>({ tenantId: _t, ...row }: T) => row;
     return {
       audit: bare(audit), meta: (audit.meta as FullAudit["meta"]) ?? null, site: bare(site),
+      geo: geo?.result ?? null,
       checks: checks.map(bare), issues: issues.map(bare), pages: pages.map(bare), performance: performance.map(bare),
     } as unknown as FullAudit;
   }

@@ -42,6 +42,8 @@ export interface LinkInfo {
 }
 
 export interface ExtractedPage {
+  /** Bounded public HTML observations for GEO; absent on historical crawls. */
+  geo?: import("@/lib/geo/types").GeoPageEvidence;
   title: string | null;
   titleCount: number;
   metaDescription: string | null;
@@ -100,6 +102,8 @@ export interface PageData {
 }
 
 export interface RobotsInfo {
+  /** True when only part of robots.txt was retained or fetched. */
+  truncated?: boolean;
   url: string;
   status: number | null;
   found: boolean;

@@ -35,6 +35,7 @@ export interface AuditSummary extends AuditRow {
 }
 
 export interface FullAudit {
+  geo?: import("@/lib/geo/types").GeoResult | null;
   audit: AuditRow;
   meta: AuditMeta | null;
   site: SiteRow;

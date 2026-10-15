@@ -15,6 +15,7 @@ import {
   MailPlus,
   UserCog,
   Sparkles,
+  ScanSearch,
   Wrench,
   type LucideIcon,
 } from "lucide-react";
@@ -69,6 +70,7 @@ const BETA_NAV: { label: string; items: NavItem[] }[] = [
       { href: "/beta", label: "Dashboard", icon: LayoutDashboard },
       { href: "/beta/websites", label: "Websites", icon: Globe },
       { href: "/beta/audits", label: "Audit history", icon: History },
+      { href: "/beta/geo", label: "GEO Readiness", icon: ScanSearch },
       { href: "/beta/progress", label: "SEO progress", icon: TrendingUp },
       { href: "/beta/search-console", label: "Search performance", icon: TrendingUp },
     ],

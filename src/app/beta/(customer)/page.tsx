@@ -63,7 +63,8 @@ async function DashboardContent() {
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t pt-4">{w.latest ? <Link href={`/beta/audits/${w.latest.id}`} className="inline-flex items-center gap-1.5 text-sm font-medium text-primary hover:underline">View findings<ArrowRight className="size-3.5" aria-hidden/></Link> : <span className="text-xs text-muted-foreground">Ready for your first scan</span>}{w.activeAuditId ? <Link href={`/beta/audits/${w.activeAuditId}`} className={buttonVariants({variant:'outline'})}>View audit progress<ArrowRight/></Link> : <RunAuditButton websiteId={w.id} variant={w.latest ? 'outline' : 'default'} label={w.latest ? 'Re-run audit' : 'Run audit'}/>}</div>
       </li>)}</ul>
     </Section>}
-    <div className="mt-6 grid gap-3 sm:grid-cols-3">{[
+    <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">{[
+      {href:'/beta/geo',title:'GEO Readiness',description:'Review discovery, business clarity and AI search readiness.',icon:Globe},
       {href:'/beta/search-console',title:'Search performance',description:'Explore your Google Search Console insights.',icon:Search},
       {href:'/beta/progress',title:'SEO progress',description:'See how your scores and findings change.',icon:TrendingUp},
       {href:'/beta/audits',title:'Audits and reports',description:'Compare scans and download your reports.',icon:FileText},

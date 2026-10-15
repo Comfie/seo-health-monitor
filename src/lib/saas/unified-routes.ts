@@ -3,6 +3,8 @@ export function unifiedDestination(url: URL): { path: string; rewrite?: boolean 
   const p = url.pathname;
   const audit = url.searchParams.get('audit');
   const id = audit && /^[1-9]\d{0,9}$/.test(audit) ? audit : null;
+  if (p === '/geo') return { path: '/beta/geo' };
+  if (/^\/api\/geo(?:\/|$)/.test(p)) return { path: p.replace('/api/geo', '/api/beta/geo'), rewrite: true };
   if (p === '/api/health') return { path: '/api/beta/health', rewrite: true };
   if (/^\/api\/audits(?:\/|$)/.test(p)) return { path: p.replace('/api/audits', '/api/beta/audits').replace(/\/performance$/, '/pagespeed'), rewrite: true };
   if (/^\/api\/sites(?:\/|$)/.test(p)) return { path: p.replace('/api/sites', '/api/beta/websites'), rewrite: true };

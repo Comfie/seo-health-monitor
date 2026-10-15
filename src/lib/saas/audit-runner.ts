@@ -1,7 +1,9 @@
 import "server-only";
 import { recordEvent } from "./telemetry";
 import { randomUUID } from "node:crypto";
-import { and, asc, eq } from "drizzle-orm";
+import { and, asc, desc, eq } from "drizzle-orm";
+import { analyseGeo, GEO_VERSION } from "@/lib/geo/engine";
+import { queryRows } from "@/lib/geo/repository";
 import { config } from "@/lib/config";
 import { crawlSite, CrawlError, type CrawlOptions } from "@/lib/crawler/crawl";
 import { assertSafeUrl } from "@/lib/crawler/ssrf";
@@ -128,6 +130,14 @@ async function runAudit(deps: RunnerDeps, lease: Lease, signal: AbortSignal, abo
   const meta = buildAuditMeta(crawl, perf, local, { pagespeedKeyConfigured: !!(deps.pagespeedApiKey ?? config.pagespeedApiKey), limits: { maxPages, pagespeedPages } });
   const now = deps.now?.() ?? new Date();
 
+  // No additional crawling or model calls. Commit GEO with the same fenced SEO transaction.
+  const [profile] = await db.select().from(schema.geoProfiles).where(and(eq(schema.geoProfiles.tenantId, lease.tenantId), eq(schema.geoProfiles.siteId, audit.siteId))).orderBy(desc(schema.geoProfiles.id)).limit(1);
+  const geo = analyseGeo({ sourceAuditId: audit.id, sourceCompletedAt: now.toISOString(), origin: crawl.origin, pages: crawl.pages,
+    robots: crawl.robots, sitemapFound: crawl.sitemap.found, discoveredUrlCount: crawl.discoveredUrlCount,
+    seoFindings: issues, confirmed: profile?.fields, profileRevision: profile?.id ?? 0,
+    searchQueries: queryRows(gsc.snapshot && "topQueries" in gsc.snapshot ? { queries: gsc.snapshot.topQueries } : undefined) }, now);
+  signal.throwIfAborted();
+
   await completeJob(db, lease, async (tx: Tx) => {
     // Idempotent: a retry replaces anything a previous attempt of this audit could have stored.
     const t = lease.tenantId, a = lease.auditId;
@@ -141,6 +151,7 @@ async function runAudit(deps: RunnerDeps, lease: Lease, signal: AbortSignal, abo
     await insertChunks(perf.results, (rows) => tx.insert(schema.performanceResults).values(rows.map((r) => ({ tenantId: lease.tenantId, auditId: lease.auditId, ...performanceRow(r) }))));
     await tx.delete(schema.searchSnapshots).where(and(eq(schema.searchSnapshots.tenantId, t), eq(schema.searchSnapshots.auditId, a)));
     await storeAuditSnapshot(tx, gsc.snapshot);
+    await tx.insert(schema.geoAssessments).values({ tenantId: t, siteId: audit.siteId, sourceAuditId: a, methodologyVersion: GEO_VERSION, profileRevision: profile?.id ?? 0, result: geo, createdAt: now }).onConflictDoNothing();
     await tx.update(schema.audits).set({
       status: "completed", stage: "Completed", progress: 100, overallScore: scores.overall, categoryScores: scores.categories,
       counts: { ...counts }, pagesScanned: crawl.pages.length, meta, completedAt: now, error: null,

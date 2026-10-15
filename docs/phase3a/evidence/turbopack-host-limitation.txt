@@ -1,0 +1,3 @@
+Default npm run build attempted with Turbopack. Initial sandbox font fetch failed. Network-enabled and direct escalated retries failed in the existing CSS pipeline:
+creating new process -> binding to a port -> Operation not permitted (os error 1).
+Webpack production build passes; Linux/Railway default build remains a release verification gate. No build configuration was changed for this local limitation.

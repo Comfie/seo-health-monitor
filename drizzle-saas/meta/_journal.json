@@ -43,6 +43,13 @@
       "when": 1792072689272,
       "tag": "0005_ai_cost",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1792101508542,
+      "tag": "0006_geo_readiness",
+      "breakpoints": true
     }
   ]
 }

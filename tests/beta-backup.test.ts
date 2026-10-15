@@ -15,10 +15,10 @@ describe('G6 encrypted backup and restore',()=>{
   const a=await fixture(), b=await fixture();
   try {
    await a.client.exec(`insert into auth_user(id,name,email,email_verified) values ('u','Fixture','backup@example.com',true); insert into tenants(id,name,personal_user_id) values ('t','Fixture','u'); insert into memberships values ('t','u','owner'); insert into sites(tenant_id,host,display_url) values ('t','example.com','https://example.com'); insert into audits(tenant_id,site_id,input_url,start_url,status) values ('t',1,'https://example.com','https://example.com','completed'); insert into google_accounts(tenant_id,user_id,encrypted_refresh_token,scopes,connected_at) values ('t','u','SYNTHETIC-BACKUP-CREDENTIAL','readonly',now()); select setval('sites_id_seq',100,true);`);
-   const backup=await captureBackup(a.db);expect(backup.tables).toHaveLength(28);expect(backup.tables.find(t=>t.name==='__drizzle_migrations')!.rows).toHaveLength(JSON.parse(readFileSync('drizzle-saas/meta/_journal.json','utf8')).entries.length);
+   const backup=await captureBackup(a.db);expect(backup.tables).toHaveLength(30);expect(backup.tables.map(t=>t.name)).toEqual(expect.arrayContaining(['geo_assessments','geo_profiles']));expect(backup.tables.find(t=>t.name==='__drizzle_migrations')!.rows).toHaveLength(JSON.parse(readFileSync('drizzle-saas/meta/_journal.json','utf8')).entries.length);
    const encrypted=encryptBackup(backup,secret);expect(encrypted.toString()).not.toContain('SYNTHETIC-BACKUP-CREDENTIAL');expect(decryptBackup(encrypted,secret)).toEqual(backup);
    expect(()=>decryptBackup(encrypted,secret+'x')).toThrow();const tampered=Buffer.from(encrypted);tampered[tampered.length-1]^=1;expect(()=>decryptBackup(tampered,secret)).toThrow();expect(()=>encryptBackup(backup,'short')).toThrow();
-   expect(await restoreBackup(b.db,backup)).toMatchObject({tablesVerified:28,foreignKeys:'enforced throughout restore'});
+   expect(await restoreBackup(b.db,backup)).toMatchObject({tablesVerified:30,foreignKeys:'enforced throughout restore'});
    const after=await captureBackup(b.db);expect(after.tables).toEqual(backup.tables);expect(after.sequences).toEqual(backup.sequences);
    expect((await b.client.query<{id:number}>(`insert into sites(tenant_id,host,display_url) values ('t','next.example.com','https://next.example.com') returning id`)).rows[0].id).toBe(101);
    await expect(restoreBackup(b.db,backup)).rejects.toThrow('not empty');

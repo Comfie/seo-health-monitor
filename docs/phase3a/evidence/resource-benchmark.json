@@ -1,0 +1,35 @@
+[
+  {
+    "controlledFixture": true,
+    "pages": 1,
+    "robotsRules": 1000,
+    "analysisMs": 22,
+    "pdfMs": 129,
+    "assessmentBytes": 24631,
+    "pdfBytes": 9823,
+    "heapDeltaBytes": 2688016,
+    "note": "Synthetic local-business pages with duplicate text and deliberately disconnected links. Heap delta is process-level and not a peak-memory measurement."
+  },
+  {
+    "controlledFixture": true,
+    "pages": 25,
+    "robotsRules": 1000,
+    "analysisMs": 208,
+    "pdfMs": 266,
+    "assessmentBytes": 168494,
+    "pdfBytes": 27920,
+    "heapDeltaBytes": 4308584,
+    "note": "Synthetic local-business pages with duplicate text and deliberately disconnected links. Heap delta is process-level and not a peak-memory measurement."
+  },
+  {
+    "controlledFixture": true,
+    "pages": 100,
+    "robotsRules": 1000,
+    "analysisMs": 573,
+    "pdfMs": 271,
+    "assessmentBytes": 549236,
+    "pdfBytes": 27490,
+    "heapDeltaBytes": 990248,
+    "note": "Synthetic local-business pages with duplicate text and deliberately disconnected links. Heap delta is process-level and not a peak-memory measurement."
+  }
+]

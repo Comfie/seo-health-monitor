@@ -1,6 +1,7 @@
 import { sql } from "drizzle-orm";
 import { check, foreignKey, index, integer, doublePrecision, pgTable, text, timestamp, jsonb, unique, uniqueIndex } from "drizzle-orm/pg-core";
 import { memberships, tenants } from "./tenancy-schema";
+import type { ConfirmedProfile, GeoResult } from "@/lib/geo/types";
 export * from "./auth-schema";
 export * from "./tenancy-schema";
 
@@ -47,8 +48,34 @@ export const audits = pgTable(
     heartbeatAt: timestamp("heartbeat_at", { withTimezone: true }),
     createdAt: createdAt(),
   },
-  (t) => [unique("audits_tenant_id_idx").on(t.tenantId, t.id), foreignKey({ columns: [t.tenantId, t.siteId], foreignColumns: [sites.tenantId, sites.id] }).onDelete("cascade"), index("audits_site_idx").on(t.tenantId, t.siteId, t.createdAt), index("audits_status_idx").on(t.tenantId, t.status)],
+  (t) => [unique("audits_tenant_id_idx").on(t.tenantId, t.id), unique("audits_geo_source_idx").on(t.tenantId, t.siteId, t.id), foreignKey({ columns: [t.tenantId, t.siteId], foreignColumns: [sites.tenantId, sites.id] }).onDelete("cascade"), index("audits_site_idx").on(t.tenantId, t.siteId, t.createdAt), index("audits_status_idx").on(t.tenantId, t.status)],
 );
+
+/** Immutable analysis document: checks, findings, observations, methodology and evidence together. */
+export const geoAssessments = pgTable("geo_assessments", {
+  id: integer("id").primaryKey().generatedByDefaultAsIdentity(),
+  tenantId: text("tenant_id").notNull().references(() => tenants.id, { onDelete: "cascade" }),
+  siteId: integer("site_id").notNull(),
+  sourceAuditId: integer("source_audit_id").notNull(),
+  methodologyVersion: text("methodology_version").notNull(),
+  profileRevision: integer("profile_revision").notNull().default(0),
+  result: jsonb("result").$type<GeoResult>().notNull(),
+  createdAt: createdAt(),
+}, t => [
+  foreignKey({ name: "geo_assessment_source_fk", columns: [t.tenantId, t.siteId, t.sourceAuditId], foreignColumns: [audits.tenantId, audits.siteId, audits.id] }).onDelete("cascade"),
+  uniqueIndex("geo_source_version_idx").on(t.tenantId, t.sourceAuditId, t.methodologyVersion, t.profileRevision),
+  index("geo_history_idx").on(t.tenantId, t.siteId, t.createdAt),
+]);
+
+/** Owner assertions are append-only and separate from website observations. */
+export const geoProfiles = pgTable("geo_profiles", {
+  id: integer("id").primaryKey().generatedByDefaultAsIdentity(),
+  tenantId: text("tenant_id").notNull().references(() => tenants.id, { onDelete: "cascade" }),
+  siteId: integer("site_id").notNull(),
+  confirmedBy: text("confirmed_by").notNull(),
+  fields: jsonb("fields").$type<ConfirmedProfile>().notNull(),
+  createdAt: createdAt(),
+}, t => [foreignKey({ columns: [t.tenantId, t.siteId], foreignColumns: [sites.tenantId, sites.id] }).onDelete("cascade"), index("geo_profile_site_idx").on(t.tenantId, t.siteId, t.id)]);
 
 export const pages = pgTable(
   "pages",

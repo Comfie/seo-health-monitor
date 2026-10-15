@@ -5,6 +5,31 @@ import type { FullAudit } from "@/lib/audit/repository";
 import { CATEGORIES, CATEGORY_LABELS } from "@/lib/audit/types";
 import { assessScore, scoreLabel } from "@/lib/audit/scoring";
 import { buildActionPlan, categoryLabel } from "./action-plan";
+import type { GeoResult } from "@/lib/geo/types";
+import { geoToMarkdown } from "./geo";
+
+/** Shared PDFKit engine and report content for standalone GEO and combined SEO reports. */
+function appendGeo(doc: PDFKit.PDFDocument, r: GeoResult) {
+  for (const raw of geoToMarkdown(r, { compact: true }).split("\n")) {
+    if (!raw.trim() || raw === "~~~text" || raw === "~~~") continue;
+    const heading = /^(#{1,3})\s+(.*)/.exec(raw);
+    if (doc.y > doc.page.height - (heading ? 110 : 75)) doc.addPage();
+    doc.font(heading ? "Helvetica-Bold" : "Helvetica").fontSize(heading ? heading[1].length === 1 ? 22 : 12 : 9).fillColor(heading ? COLORS.accent : COLORS.ink).text(clean(heading ? heading[2] : raw), { paragraphGap: 5 });
+  }
+}
+
+export async function renderGeoPdf(r: GeoResult): Promise<Buffer> {
+  const doc = new PDFDocument({ size: "A4", margin: 50, bufferPages: true, info: { Title: "GEO Readiness Report", Author: "SEO Health Monitor" } });
+  const chunks: Buffer[] = []; doc.on("data", (chunk: Buffer) => chunks.push(chunk));
+  const done = new Promise<Buffer>((resolve, reject) => { doc.on("end", () => resolve(Buffer.concat(chunks))); doc.on("error", reject); });
+  appendGeo(doc, r);
+  const range = doc.bufferedPageRange();
+  for (let i = 0; i < range.count; i++) {
+    doc.switchToPage(i); doc.page.margins.bottom = 0;
+    doc.font("Helvetica").fontSize(8).fillColor(COLORS.muted).text(`SEO Health Monitor - GEO ${r.methodology.version} - page ${i + 1} of ${range.count}`, 50, doc.page.height - 35, { width: doc.page.width - 100, align: "center", lineBreak: false });
+  }
+  doc.end(); return done;
+}
 
 const COLORS = {
   ink: "#111827",
@@ -182,6 +207,8 @@ export async function renderAuditPdf(full: FullAudit, extras: { searchConsole?: 
       }
     }
   }
+
+  if (full.geo) { doc.addPage(); appendGeo(doc, full.geo); }
 
   // AI consultant
   if (audit.aiReport) {

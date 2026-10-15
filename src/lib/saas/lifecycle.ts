@@ -34,12 +34,14 @@ export async function exportAccount(db: SaasDb, context: TenantContext) {
     const findings = await tx.select().from(s.issues).where(eq(s.issues.tenantId, context.tenantId));
     const performance = await tx.select().from(s.performanceResults).where(eq(s.performanceResults.tenantId, context.tenantId));
     const searchSnapshots = await tx.select().from(s.searchSnapshots).where(eq(s.searchSnapshots.tenantId, context.tenantId));
+    const geoAssessments = await tx.select().from(s.geoAssessments).where(eq(s.geoAssessments.tenantId, context.tenantId));
+    const geoProfiles = await tx.select().from(s.geoProfiles).where(eq(s.geoProfiles.tenantId, context.tenantId));
     const connections = await tx.select({ siteId: s.searchConsoleConnections.siteId, property: s.searchConsoleConnections.property, status: s.searchConsoleConnections.status, connectedAt: s.searchConsoleConnections.connectedAt }).from(s.searchConsoleConnections).where(eq(s.searchConsoleConnections.tenantId, context.tenantId));
     const events = await tx.select({ action: activity.action, metadata: activity.metadata, createdAt: activity.createdAt }).from(activity).where(eq(activity.tenantId, context.tenantId));
     const usage = await tx.select({ auditId: usageRecords.auditId, kind: usageRecords.kind, units: usageRecords.units, costMicros: usageRecords.costMicros, createdAt: usageRecords.createdAt }).from(usageRecords).where(eq(usageRecords.tenantId, context.tenantId));
     const bare = <T extends { tenantId: string }>({ tenantId: _tenant, ...row }: T) => row;
     return { format: 'seo-health-monitor-account', version: 1, exportedAt: new Date().toISOString(), profile: owner,
-      websites: websites.map(bare), audits: audits.map(bare), pages: pages.map(bare), checks: checks.map(bare), findings: findings.map(bare), performance: performance.map(bare), searchSnapshots: searchSnapshots.map(bare), connections, activity: events, usage };
+      websites: websites.map(bare), audits: audits.map(bare), pages: pages.map(bare), checks: checks.map(bare), findings: findings.map(bare), performance: performance.map(bare), searchSnapshots: searchSnapshots.map(bare), geoAssessments: geoAssessments.map(bare), geoProfiles: geoProfiles.map(bare), connections, activity: events, usage };
   });
 }
 

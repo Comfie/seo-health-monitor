@@ -296,6 +296,20 @@ export function extractPage(html: string, pageUrl: string, siteHost: string): Ex
   const body = $("body").clone();
   body.find("script, style, noscript, template, svg, iframe, canvas").remove();
   const bodyText = clean(body.text());
+  const directives: Record<string, string> = {};
+  head.find('meta[name]').each((_, el) => {
+    const name = ($(el).attr('name') ?? '').toLowerCase();
+    if (['robots', 'googlebot', 'bingbot', 'oai-searchbot'].includes(name)) directives[name] = [directives[name], $(el).attr('content')].filter(Boolean).join(', ').slice(0, 2000);
+  });
+  const geo: import('@/lib/geo/types').GeoPageEvidence = {
+    version: 1, text: bodyText.slice(0, 8000), textComplete: bodyText.length <= 8000,
+    introduction: clean(body.find('main p, article p, p').first().text()).slice(0, 600),
+    author: clean(head.find('meta[name="author" i]').attr('content') ?? $('a[rel~="author"], [itemprop="author"]').first().text()).slice(0, 200) || null,
+    dates: $('time[datetime]').map((_, el) => $(el).attr('datetime') ?? '').get().slice(0, 10),
+    references: links.filter(l => !l.internal).slice(0, 30).map(l => ({ url: l.href, text: l.text.slice(0, 200) })),
+    navigation: $('nav a[href], header a[href]').map((_, el) => resolveHref($(el).attr('href') ?? '', pageUrl)).get().filter((u): u is string => !!u).slice(0, 100),
+    directives, dataNosnippet: $('[data-nosnippet]').length > 0,
+  };
   const words = bodyText.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? [];
   const wordCount = words.length;
 
@@ -314,6 +328,7 @@ export function extractPage(html: string, pageUrl: string, siteHost: string): Ex
   }
 
   return {
+    geo,
     title,
     titleCount: titles.length,
     metaDescription,

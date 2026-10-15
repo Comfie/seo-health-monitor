@@ -1,0 +1,60 @@
+{
+  "branch": "phase3a-geo-readiness",
+  "preservedProductionCommit": "652d641762e6cef2fd5d5f08a32653cbb27db77d",
+  "tests": {
+    "files": 25,
+    "passed": 355,
+    "newGeoTests": 82
+  },
+  "typecheck": "pass",
+  "eslint": "pass",
+  "productionWebpackBuild": "pass",
+  "defaultTurbopackBuild": "host IPC binding blocked (EPERM), including escalated retry",
+  "railwayStandaloneSmoke": "pass",
+  "workerBundle": "pass",
+  "workerDisabledStartup": "expected exit 1 without database connection",
+  "schemaSnapshotParity": "no changes",
+  "migrationRehearsal": "populated 0005 to 0006 passed; restricted DML role and ownership FKs tested",
+  "browser": {
+    "desktopWidth": 1440,
+    "mobileWidth": 390,
+    "horizontalOverflow": false,
+    "assessment": true,
+    "profileConfirmation": true,
+    "comparison": true,
+    "exports": [
+      "PDF",
+      "JSON",
+      "CSV",
+      "Markdown"
+    ],
+    "fixProvider": "Claude Code deterministic instructions checked",
+    "twoTenants": true,
+    "foreignApiExportStatus": 404,
+    "foreignPage": "generic not-found; no customer assessment content",
+    "consoleErrors": 0
+  },
+  "actualPublicCrawls": [
+    {
+      "url": "https://beanthere.co.za/",
+      "pages": 3
+    },
+    {
+      "url": "https://www.gov.za/",
+      "pages": 3
+    },
+    {
+      "url": "https://example.com/",
+      "pages": 1
+    }
+  ],
+  "productionMutations": false,
+  "pushOrDeployment": false,
+  "releaseGates": [
+    "explicit owner approval",
+    "fresh verified backup and deletion ledger",
+    "isolated PostgreSQL 18 rehearsal",
+    "default Turbopack build on release/Linux host"
+  ],
+  "revisionNote": "Exact tested commit is recorded in the final handover; this file is included in that commit."
+}
