@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "at": "2026-10-21T06:32:45.817Z",
+  "migrations": 7,
+  "recent_workers": 1,
+  "active_jobs": 0,
+  "failure_events": 0,
+  "existingDomainTablesPreserved": [
+    "sites",
+    "audits",
+    "pages",
+    "checks",
+    "issues",
+    "performance_results",
+    "google_accounts",
+    "search_console_connections",
+    "search_snapshots",
+    "tenants",
+    "memberships"
+  ],
+  "comparisonExcludesOnlyReleaseSmokeWebsiteAndAudit": true,
+  "releaseSmoke": {
+    "website": 8,
+    "audit": 27,
+    "pages": 1,
+    "assessments": 2,
+    "profiles": 1,
+    "usage": [
+      {
+        "kind": "audit",
+        "units": 1
+      },
+      {
+        "kind": "pagespeed",
+        "units": 2
+      }
+    ],
+    "performance": [
+      {
+        "status": "ok",
+        "count": 2
+      }
+    ]
+  },
+  "paidModelCalls": 0
+}

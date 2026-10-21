@@ -1,5 +1,7 @@
 # Phase 3A release verification — 20–21 October 2026
 
+**Historical pre-release decision:** the owner subsequently approved deployment, completed successfully on 21 October. See the [production deployment receipt](production-deployment.md) for the current status and live evidence.
+
 **Recommendation: GO for the owner-approved migration and release window. No deployment is authorised by this report.** No production migration, customer-record change, push, merge, service restart or Railway variable change was performed.
 
 ## Exact tested revision and preserved production

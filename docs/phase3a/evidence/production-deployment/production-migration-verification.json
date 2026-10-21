@@ -1,0 +1,77 @@
+{
+  "release": "405c3d1c48e03659be842570cb7101051e956783",
+  "approvedAt": "2026-10-21T06:07:44.493Z",
+  "backupSha256": "39c98777577b0a20edd6fe9ab40c451e1edc9c94f231c8488a71455e6577c32a",
+  "backupCreatedAt": "2026-10-21T06:05:38.007Z",
+  "migrationsBefore": 6,
+  "countsBefore": {
+    "users": 3,
+    "tenants": 3,
+    "memberships": 3,
+    "websites": 2,
+    "audits": 2,
+    "pages": 50,
+    "checks": 110,
+    "issues": 118,
+    "google_accounts": 1,
+    "google_connections": 1
+  },
+  "activeAuditsBefore": 0,
+  "migrationsAfter": 7,
+  "countsAfter": {
+    "users": 3,
+    "tenants": 3,
+    "memberships": 3,
+    "websites": 2,
+    "audits": 2,
+    "pages": 50,
+    "checks": 110,
+    "issues": 118,
+    "google_accounts": 1,
+    "google_connections": 1
+  },
+  "originalTableFingerprintsUnchanged": true,
+  "geo": {
+    "assessments": 0,
+    "profiles": 0
+  },
+  "constraints": [
+    {
+      "name": "geo_assessment_source_fk",
+      "definition": "FOREIGN KEY (tenant_id, site_id, source_audit_id) REFERENCES audits(tenant_id, site_id, id) ON DELETE CASCADE"
+    },
+    {
+      "name": "geo_assessments_tenant_id_tenants_id_fk",
+      "definition": "FOREIGN KEY (tenant_id) REFERENCES tenants(id) ON DELETE CASCADE"
+    },
+    {
+      "name": "geo_profiles_tenant_id_site_id_sites_tenant_id_id_fk",
+      "definition": "FOREIGN KEY (tenant_id, site_id) REFERENCES sites(tenant_id, id) ON DELETE CASCADE"
+    },
+    {
+      "name": "geo_profiles_tenant_id_tenants_id_fk",
+      "definition": "FOREIGN KEY (tenant_id) REFERENCES tenants(id) ON DELETE CASCADE"
+    }
+  ],
+  "indexes": [
+    "geo_assessments_pkey",
+    "geo_history_idx",
+    "geo_profile_site_idx",
+    "geo_profiles_pkey",
+    "geo_source_version_idx"
+  ],
+  "applicationRole": {
+    "role": "seo_app",
+    "rolsuper": false,
+    "rolcreatedb": false,
+    "rolcreaterole": false,
+    "schema_create": false,
+    "assessment_dml": true,
+    "profile_dml": true,
+    "assessment_sequence": true,
+    "profile_sequence": true
+  },
+  "passed": true,
+  "completedAt": "2026-10-21T06:08:00.586Z",
+  "schemaChangesOnly": true
+}

@@ -1,5 +1,9 @@
 # Phase 3A — GEO Readiness
 
+## Production deployment — 21 October 2026
+
+**Deployed after explicit owner approval.** Both existing Railway services run `405c3d1c48e03659be842570cb7101051e956783`; production migration `0006` and live HTTPS/worker/GEO smoke checks passed. See the [deployment receipt](production-deployment.md), including fresh backup, data-integrity evidence and production screenshots. The release-validation section below records the pre-deployment decision.
+
 ## Release validation — 20–21 October 2026
 
 **GO for owner approval; production remains unchanged.** See the [release verification report](release-verification.md) for the backup, PostgreSQL 18 migration rehearsal, Linux Turbopack evidence and exact deployment/rollback plan.

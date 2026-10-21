@@ -1,0 +1,12 @@
+{
+  "createdAt": "2026-10-21T06:05:38.007Z",
+  "archiveSha256": "39c98777577b0a20edd6fe9ab40c451e1edc9c94f231c8488a71455e6577c32a",
+  "bytes": 215778,
+  "tables": 28,
+  "rows": 413,
+  "migrations": 6,
+  "consistentSnapshot": true,
+  "archiveTocVerified": true,
+  "deletionLedgerPreserved": true,
+  "privateStorageOutsideRepository": true
+}

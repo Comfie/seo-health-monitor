@@ -1,0 +1,8 @@
+{
+  "at": "2026-10-21T06:38:26.560Z",
+  "url": "https://seo-health-monitor-production.up.railway.app/api/health",
+  "status": 200,
+  "body": {
+    "ok": true
+  }
+}

@@ -1,6 +1,6 @@
 # Deployment review and rollback
 
-**No deployment is authorised or performed by this work.** Both production services automatically deploy from `main`; do not push/merge or change Railway variables before explicit owner approval.
+**Current status:** the owner approved deployment and both services now run the reviewed release. See the [production deployment receipt](production-deployment.md). The preparation notes below preserve the release plan and rollback baseline. Future pushes/merges or Railway variable changes still require their applicable deployment authorisation.
 
 **20–21 October release update:** the [release verification report](release-verification.md) supersedes the original pending-gate statements below. A fresh direct-connection backup was restored on isolated native PostgreSQL 18, the actual six-entry production ledger was verified, and pending `0006`, repeatability, failure rollback and restricted-role grants passed. Default Linux Turbopack and both runtime paths passed without Docker. Follow the report's exact approved-release sequence; no production schema change has occurred.
 

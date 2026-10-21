@@ -1,0 +1,18 @@
+{
+  "at": "2026-10-21T06:11:52.479Z",
+  "release": "405c3d1c48e03659be842570cb7101051e956783",
+  "services": [
+    {
+      "service": "seo-health-monitor",
+      "deployment": "ed6d93fb-4893-4d34-809d-96dcdd1dbbb3",
+      "status": "SUCCESS",
+      "commit": "405c3d1c48e03659be842570cb7101051e956783"
+    },
+    {
+      "service": "seo-worker",
+      "deployment": "2c06519c-14a0-4db7-8bdf-5e0b274cb868",
+      "status": "SUCCESS",
+      "commit": "405c3d1c48e03659be842570cb7101051e956783"
+    }
+  ]
+}

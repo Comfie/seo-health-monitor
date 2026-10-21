@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "first": 1,
+  "second": 2,
+  "checks": 22,
+  "categories": 5,
+  "score": 81,
+  "coverage": 93,
+  "evidenceAndConfidence": true,
+  "unavailableNotFailed": true,
+  "crawlerPurposes": true,
+  "exports": [
+    {
+      "format": "json",
+      "status": 200,
+      "bytes": 29706
+    },
+    {
+      "format": "pdf",
+      "status": 200,
+      "bytes": 10356
+    },
+    {
+      "format": "csv",
+      "status": 200,
+      "bytes": 12408
+    },
+    {
+      "format": "md",
+      "status": 200,
+      "bytes": 11989
+    },
+    {
+      "format": "fix",
+      "status": 200,
+      "bytes": 4553
+    }
+  ],
+  "profileConfirmation": "literal observed description on synthetic example.com site",
+  "historicalSnapshotUnchanged": true,
+  "comparison": true,
+  "seoReportIntegration": true,
+  "adminForeignWebsiteDenials": 4,
+  "anonymousExportDenials": [
+    {
+      "format": "json",
+      "status": 401
+    },
+    {
+      "format": "pdf",
+      "status": 401
+    },
+    {
+      "format": "csv",
+      "status": 401
+    },
+    {
+      "format": "md",
+      "status": 401
+    },
+    {
+      "format": "fix",
+      "status": 401
+    }
+  ],
+  "fixProviders": [
+    {
+      "provider": "Claude Code",
+      "status": 200
+    },
+    {
+      "provider": "OpenAI Codex",
+      "status": 200
+    },
+    {
+      "provider": "Cursor",
+      "status": 200
+    },
+    {
+      "provider": "GitHub Copilot",
+      "status": 200
+    },
+    {
+      "provider": "Human developer",
+      "status": 200
+    }
+  ],
+  "browser": {
+    "desktop": {
+      "width": 1440,
+      "overflow": false
+    },
+    "mobile": {
+      "width": 390,
+      "overflow": false
+    },
+    "comparisonVisible": true,
+    "pageExceptions": 0
+  },
+  "searchPerformancePage": {
+    "url": "https://seo-health-monitor-production.up.railway.app/beta/search-console",
+    "headings": [
+      "Search performance",
+      "Connect Google Search Console"
+    ]
+  },
+  "finalUrl": "https://seo-health-monitor-production.up.railway.app/beta/geo"
+}

@@ -1,0 +1,8 @@
+> next build
+[INFO] ▲ Next.js 16.4.0 (Turbopack)
+[INFO] ✓ Compiled successfully in 9.9s
+[INFO]   Running TypeScript ...
+[INFO]   Finished TypeScript in 11.9s ...
+[INFO] ✓ Generating static pages using 31 workers (65/65) in 1045ms
+Starting Healthcheck
+[1/1] Healthcheck succeeded!
