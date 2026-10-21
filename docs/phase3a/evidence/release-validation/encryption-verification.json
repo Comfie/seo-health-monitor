@@ -1,0 +1,7 @@
+{
+  "restoredTokensDecrypted": 1,
+  "wrongTenantDecryptionRejected": true,
+  "providerRequests": 0,
+  "plaintextWrittenOrLogged": false,
+  "productionKeyCopiedToVm": false
+}

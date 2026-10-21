@@ -1,0 +1,203 @@
+{
+  "createdAt": "2026-10-20T18:08:09.497Z",
+  "postgres": "18.6 (Debian 18.6-1.pgdg13+2)",
+  "readOnly": "on",
+  "tls": true,
+  "tlsMode": "require: encrypted transport; provider self-signed certificate is not CA-verified",
+  "bytes": 215778,
+  "archiveSha256": "60c550824aa94a673ffea7f84f218dd8162fbf2a0c370dea24272dc3f646c13d",
+  "consistentExportedSnapshot": true,
+  "archiveFormatVerified": true,
+  "tableCounts": [
+    {
+      "schema": "drizzle",
+      "table": "__drizzle_migrations",
+      "rows": 6
+    },
+    {
+      "schema": "public",
+      "table": "account_activity",
+      "rows": 13
+    },
+    {
+      "schema": "public",
+      "table": "account_deletion_records",
+      "rows": 0
+    },
+    {
+      "schema": "public",
+      "table": "administrators",
+      "rows": 1
+    },
+    {
+      "schema": "public",
+      "table": "audits",
+      "rows": 2
+    },
+    {
+      "schema": "public",
+      "table": "auth_account",
+      "rows": 3
+    },
+    {
+      "schema": "public",
+      "table": "auth_rate_limit",
+      "rows": 4
+    },
+    {
+      "schema": "public",
+      "table": "auth_session",
+      "rows": 3
+    },
+    {
+      "schema": "public",
+      "table": "auth_user",
+      "rows": 3
+    },
+    {
+      "schema": "public",
+      "table": "auth_verification",
+      "rows": 0
+    },
+    {
+      "schema": "public",
+      "table": "background_jobs",
+      "rows": 2
+    },
+    {
+      "schema": "public",
+      "table": "beta_invitations",
+      "rows": 2
+    },
+    {
+      "schema": "public",
+      "table": "checks",
+      "rows": 110
+    },
+    {
+      "schema": "public",
+      "table": "google_accounts",
+      "rows": 1
+    },
+    {
+      "schema": "public",
+      "table": "google_oauth_states",
+      "rows": 1
+    },
+    {
+      "schema": "public",
+      "table": "issues",
+      "rows": 118
+    },
+    {
+      "schema": "public",
+      "table": "memberships",
+      "rows": 3
+    },
+    {
+      "schema": "public",
+      "table": "operational_events",
+      "rows": 10
+    },
+    {
+      "schema": "public",
+      "table": "pages",
+      "rows": 50
+    },
+    {
+      "schema": "public",
+      "table": "performance_results",
+      "rows": 12
+    },
+    {
+      "schema": "public",
+      "table": "search_console_connections",
+      "rows": 1
+    },
+    {
+      "schema": "public",
+      "table": "search_console_jobs",
+      "rows": 1
+    },
+    {
+      "schema": "public",
+      "table": "search_snapshots",
+      "rows": 1
+    },
+    {
+      "schema": "public",
+      "table": "sites",
+      "rows": 2
+    },
+    {
+      "schema": "public",
+      "table": "sqlite_imports",
+      "rows": 0
+    },
+    {
+      "schema": "public",
+      "table": "system_heartbeats",
+      "rows": 46
+    },
+    {
+      "schema": "public",
+      "table": "tenants",
+      "rows": 3
+    },
+    {
+      "schema": "public",
+      "table": "usage_records",
+      "rows": 15
+    }
+  ],
+  "migrationHashes": [
+    {
+      "id": 1,
+      "hash": "932a690798014ef2fe6fd4c30583a5d8e82b06caf752953a6feb7b546634f166",
+      "created_at": "1792000358095"
+    },
+    {
+      "id": 2,
+      "hash": "4dcb2ef85758d5afacf2125ae999f3ce5a897c73ad32b6759b4d58327e901a8c",
+      "created_at": "1792003835582"
+    },
+    {
+      "id": 3,
+      "hash": "a4cd73e0361d83729a6af602a576fad9f649f885dd844a0dc7bd1e0be18b38b4",
+      "created_at": "1792005807559"
+    },
+    {
+      "id": 4,
+      "hash": "0f5fa8e03e942a615b20c1279a77a34884f98902b1557f30a4fcf0265b347b72",
+      "created_at": "1792043942319"
+    },
+    {
+      "id": 5,
+      "hash": "ec1f2d7cbfeb210815ae04ca5c3cce97cc8731096374f81bff2a6e32e02f9705",
+      "created_at": "1792050559947"
+    },
+    {
+      "id": 6,
+      "hash": "b7eb3c240f3e2350bea2e845e85a2ff39fb5424f3d362288475c77922034cc46",
+      "created_at": "1792072689272"
+    }
+  ],
+  "relationships": {
+    "orphan_memberships": 0,
+    "orphan_websites": 0,
+    "orphan_audits": 0
+  },
+  "restrictedApplicationRole": {
+    "rolsuper": false,
+    "rolcreatedb": false,
+    "rolcreaterole": false,
+    "schema_create": false
+  },
+  "deletionLedgerRecords": 0,
+  "privateFilesOutsideRepository": true,
+  "productionRecordWrites": false,
+  "restoreRoleCreationRequired": [
+    "seo_app"
+  ],
+  "clusterRolePasswordsAndEnvironmentSecretsExcluded": true
+}

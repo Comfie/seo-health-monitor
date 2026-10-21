@@ -1,0 +1,26 @@
+[
+  {
+    "service": "seo-health-monitor",
+    "serviceId": "899895fa-f368-42d9-aba6-e1a6ccb9a5ab",
+    "deployments": [
+      {
+        "id": "18456182-b65b-48fc-858f-6988d1f04351",
+        "status": "SUCCESS",
+        "commit": "652d641762e6cef2fd5d5f08a32653cbb27db77d",
+        "branch": "main"
+      }
+    ]
+  },
+  {
+    "service": "seo-worker",
+    "serviceId": "c84c9305-d840-498c-b43f-fbdcfc1378e7",
+    "deployments": [
+      {
+        "id": "db43101f-9567-42ff-b72e-3e927eae664d",
+        "status": "SUCCESS",
+        "commit": "652d641762e6cef2fd5d5f08a32653cbb27db77d",
+        "branch": "main"
+      }
+    ]
+  }
+]

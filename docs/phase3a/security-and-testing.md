@@ -1,6 +1,6 @@
 # Security and verification
 
-No production database was connected to or changed during development. Railway access was read-only deployment metadata. The branch was created from verified production `main`; no push, merge, service-variable change or deployment was performed.
+During implementation no production database was connected to. During later release validation, a direct read-only production connection created a consistent backup; no production records or schema were changed. Railway deployment metadata remained read-only. The branch was created from verified production `main`; no push, merge, service-variable change or deployment was performed. See the [release verification report](release-verification.md) for current results and explicit transport/browser/provider limitations.
 
 ## Tenant and lifecycle controls
 

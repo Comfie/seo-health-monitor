@@ -2,6 +2,8 @@
 
 **No deployment is authorised or performed by this work.** Both production services automatically deploy from `main`; do not push/merge or change Railway variables before explicit owner approval.
 
+**20–21 October release update:** the [release verification report](release-verification.md) supersedes the original pending-gate statements below. A fresh direct-connection backup was restored on isolated native PostgreSQL 18, the actual six-entry production ledger was verified, and pending `0006`, repeatability, failure rollback and restricted-role grants passed. Default Linux Turbopack and both runtime paths passed without Docker. Follow the report's exact approved-release sequence; no production schema change has occurred.
+
 ## Preserved production baseline
 
 `main` and fetched `origin/main` were `652d641762e6cef2fd5d5f08a32653cbb27db77d`. Both active Railway deployments still matched that revision at the later read-only check. Deployment IDs and Dockerfile paths are in [production-preservation.json](evidence/production-preservation.json). Development is on `phase3a-geo-readiness`; no uncommitted work existed at the start.
@@ -18,12 +20,12 @@ The new uniqueness constraint scans/locks the audit table while being installed.
 
 [OPERATIONS.md](../OPERATIONS.md#backups-and-restore) states there are **no scheduled automatic backups**. The approved procedure is an operator-owned `pg_dump --no-owner`, stored privately with mode 600, before every migration and at least weekly. `seo_app` has DML/sequence rights and PostgreSQL-owned default privileges for future tables; the operator login owns migrations. Existing encrypted logical backup/restore tooling discovers all new tables and is tested, but its target guards still require review before production use.
 
-No fresh live backup or live restore was taken during development. Before release, the operator must take a fresh dump, verify its completeness and restore it to an isolated PostgreSQL 18 target. Preserve the current deletion ledger separately and reconcile deletions after restore. Verify new-table and sequence privileges using `seo_app` without granting CREATE/ALTER/DROP, ownership, superuser or extra-database access.
+A fresh consistent live backup was subsequently taken during release validation and restored twice to isolated PostgreSQL 18, with all source table fingerprints matching. The snapshot deletion ledger is preserved separately. Before the approved live migration, refresh the backup/ledger and confirm the target again. Production `seo_app` privileges remain unchanged; inherited new-table and sequence rights were verified in the restored environment without granting schema-management rights.
 
 ## Approved release sequence
 
 1. Obtain explicit owner approval for the concrete tested revision, migration and web/worker rollout. Preserve the currently active image/deployment IDs and recent backup.
-2. Verify the default Turbopack build on the release/Linux host: local webpack production validation passes, but this Mac host denied the Turbopack CSS compiler IPC bind even with an escalated retry. In an isolated PostgreSQL 18 environment, apply the exact seven-migration ledger, verify populated upgrade and restricted-role access, execute two-tenant smoke tests and restore rehearsal. No credentials enter Git or reports.
+2. Review the successful default Linux Turbopack build, populated native PostgreSQL 18 rehearsal, restricted-role checks and two-tenant runtime evidence in the release report. Repeat affected gates if application/dependency/migration code changes. No credentials enter Git or reports.
 3. During the approved maintenance window, take/verify the fresh production backup and apply pending migrations with the operator login using the existing confirmed-target workflow in OPERATIONS.md. Review whether 0005 is already applied. Check before/after counts and application-role privileges.
 4. Only after migration success, merge the tested feature revision to `main` with explicit approval. Railway then updates both services. Keep the existing worker concurrency, budgets, Google credentials and invitation-only setup.
 5. Verify `/api/health`, worker heartbeats and queue completion, existing SEO/Google paths, a bounded GEO assessment, private export, account isolation, history and report rendering. No provider/model configuration is added.

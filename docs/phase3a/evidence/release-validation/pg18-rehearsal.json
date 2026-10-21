@@ -1,0 +1,270 @@
+{
+  "sourceCommit": "1a071fa3a227cb9525349d6957da9adfb69e40f2",
+  "sourceArchiveSha256": "60c550824aa94a673ffea7f84f218dd8162fbf2a0c370dea24272dc3f646c13d",
+  "productionWrites": false,
+  "databases": {
+    "geo_snapshot": {
+      "restoredTables": 28,
+      "restoredRows": 413,
+      "restoredFingerprintsMatch": true,
+      "migrationsBefore": 6,
+      "migrationsAfter": 7,
+      "existingDataUnchanged": true,
+      "repeatIsNoop": true,
+      "geoRows": {
+        "assessments": 0,
+        "profiles": 0
+      },
+      "geoConstraints": [
+        {
+          "name": "geo_assessment_source_fk",
+          "definition": "FOREIGN KEY (tenant_id, site_id, source_audit_id) REFERENCES audits(tenant_id, site_id, id) ON DELETE CASCADE"
+        },
+        {
+          "name": "geo_assessments_created_at_not_null",
+          "definition": "NOT NULL created_at"
+        },
+        {
+          "name": "geo_assessments_id_not_null",
+          "definition": "NOT NULL id"
+        },
+        {
+          "name": "geo_assessments_methodology_version_not_null",
+          "definition": "NOT NULL methodology_version"
+        },
+        {
+          "name": "geo_assessments_pkey",
+          "definition": "PRIMARY KEY (id)"
+        },
+        {
+          "name": "geo_assessments_profile_revision_not_null",
+          "definition": "NOT NULL profile_revision"
+        },
+        {
+          "name": "geo_assessments_result_not_null",
+          "definition": "NOT NULL result"
+        },
+        {
+          "name": "geo_assessments_site_id_not_null",
+          "definition": "NOT NULL site_id"
+        },
+        {
+          "name": "geo_assessments_source_audit_id_not_null",
+          "definition": "NOT NULL source_audit_id"
+        },
+        {
+          "name": "geo_assessments_tenant_id_not_null",
+          "definition": "NOT NULL tenant_id"
+        },
+        {
+          "name": "geo_assessments_tenant_id_tenants_id_fk",
+          "definition": "FOREIGN KEY (tenant_id) REFERENCES tenants(id) ON DELETE CASCADE"
+        },
+        {
+          "name": "geo_profiles_confirmed_by_not_null",
+          "definition": "NOT NULL confirmed_by"
+        },
+        {
+          "name": "geo_profiles_created_at_not_null",
+          "definition": "NOT NULL created_at"
+        },
+        {
+          "name": "geo_profiles_fields_not_null",
+          "definition": "NOT NULL fields"
+        },
+        {
+          "name": "geo_profiles_id_not_null",
+          "definition": "NOT NULL id"
+        },
+        {
+          "name": "geo_profiles_pkey",
+          "definition": "PRIMARY KEY (id)"
+        },
+        {
+          "name": "geo_profiles_site_id_not_null",
+          "definition": "NOT NULL site_id"
+        },
+        {
+          "name": "geo_profiles_tenant_id_not_null",
+          "definition": "NOT NULL tenant_id"
+        },
+        {
+          "name": "geo_profiles_tenant_id_site_id_sites_tenant_id_id_fk",
+          "definition": "FOREIGN KEY (tenant_id, site_id) REFERENCES sites(tenant_id, id) ON DELETE CASCADE"
+        },
+        {
+          "name": "geo_profiles_tenant_id_tenants_id_fk",
+          "definition": "FOREIGN KEY (tenant_id) REFERENCES tenants(id) ON DELETE CASCADE"
+        }
+      ],
+      "geoIndexes": [
+        {
+          "name": "geo_assessments_pkey",
+          "definition": "CREATE UNIQUE INDEX geo_assessments_pkey ON public.geo_assessments USING btree (id)"
+        },
+        {
+          "name": "geo_history_idx",
+          "definition": "CREATE INDEX geo_history_idx ON public.geo_assessments USING btree (tenant_id, site_id, created_at)"
+        },
+        {
+          "name": "geo_profile_site_idx",
+          "definition": "CREATE INDEX geo_profile_site_idx ON public.geo_profiles USING btree (tenant_id, site_id, id)"
+        },
+        {
+          "name": "geo_profiles_pkey",
+          "definition": "CREATE UNIQUE INDEX geo_profiles_pkey ON public.geo_profiles USING btree (id)"
+        },
+        {
+          "name": "geo_source_version_idx",
+          "definition": "CREATE UNIQUE INDEX geo_source_version_idx ON public.geo_assessments USING btree (tenant_id, source_audit_id, methodology_version, profile_revision)"
+        }
+      ],
+      "relationships": {
+        "orphan_memberships": 0,
+        "orphan_websites": 0,
+        "orphan_audits": 0
+      }
+    },
+    "geo_failure": {
+      "restoredTables": 28,
+      "restoredRows": 413,
+      "restoredFingerprintsMatch": true,
+      "migrationsBefore": 6,
+      "injectedFailure": {
+        "sqlstate": "22012",
+        "entireMigrationRolledBack": true,
+        "originalDataUnchanged": true,
+        "ledgerUnchanged": true
+      },
+      "migrationsAfter": 7,
+      "existingDataUnchanged": true,
+      "repeatIsNoop": true,
+      "geoRows": {
+        "assessments": 0,
+        "profiles": 0
+      },
+      "geoConstraints": [
+        {
+          "name": "geo_assessment_source_fk",
+          "definition": "FOREIGN KEY (tenant_id, site_id, source_audit_id) REFERENCES audits(tenant_id, site_id, id) ON DELETE CASCADE"
+        },
+        {
+          "name": "geo_assessments_created_at_not_null",
+          "definition": "NOT NULL created_at"
+        },
+        {
+          "name": "geo_assessments_id_not_null",
+          "definition": "NOT NULL id"
+        },
+        {
+          "name": "geo_assessments_methodology_version_not_null",
+          "definition": "NOT NULL methodology_version"
+        },
+        {
+          "name": "geo_assessments_pkey",
+          "definition": "PRIMARY KEY (id)"
+        },
+        {
+          "name": "geo_assessments_profile_revision_not_null",
+          "definition": "NOT NULL profile_revision"
+        },
+        {
+          "name": "geo_assessments_result_not_null",
+          "definition": "NOT NULL result"
+        },
+        {
+          "name": "geo_assessments_site_id_not_null",
+          "definition": "NOT NULL site_id"
+        },
+        {
+          "name": "geo_assessments_source_audit_id_not_null",
+          "definition": "NOT NULL source_audit_id"
+        },
+        {
+          "name": "geo_assessments_tenant_id_not_null",
+          "definition": "NOT NULL tenant_id"
+        },
+        {
+          "name": "geo_assessments_tenant_id_tenants_id_fk",
+          "definition": "FOREIGN KEY (tenant_id) REFERENCES tenants(id) ON DELETE CASCADE"
+        },
+        {
+          "name": "geo_profiles_confirmed_by_not_null",
+          "definition": "NOT NULL confirmed_by"
+        },
+        {
+          "name": "geo_profiles_created_at_not_null",
+          "definition": "NOT NULL created_at"
+        },
+        {
+          "name": "geo_profiles_fields_not_null",
+          "definition": "NOT NULL fields"
+        },
+        {
+          "name": "geo_profiles_id_not_null",
+          "definition": "NOT NULL id"
+        },
+        {
+          "name": "geo_profiles_pkey",
+          "definition": "PRIMARY KEY (id)"
+        },
+        {
+          "name": "geo_profiles_site_id_not_null",
+          "definition": "NOT NULL site_id"
+        },
+        {
+          "name": "geo_profiles_tenant_id_not_null",
+          "definition": "NOT NULL tenant_id"
+        },
+        {
+          "name": "geo_profiles_tenant_id_site_id_sites_tenant_id_id_fk",
+          "definition": "FOREIGN KEY (tenant_id, site_id) REFERENCES sites(tenant_id, id) ON DELETE CASCADE"
+        },
+        {
+          "name": "geo_profiles_tenant_id_tenants_id_fk",
+          "definition": "FOREIGN KEY (tenant_id) REFERENCES tenants(id) ON DELETE CASCADE"
+        }
+      ],
+      "geoIndexes": [
+        {
+          "name": "geo_assessments_pkey",
+          "definition": "CREATE UNIQUE INDEX geo_assessments_pkey ON public.geo_assessments USING btree (id)"
+        },
+        {
+          "name": "geo_history_idx",
+          "definition": "CREATE INDEX geo_history_idx ON public.geo_assessments USING btree (tenant_id, site_id, created_at)"
+        },
+        {
+          "name": "geo_profile_site_idx",
+          "definition": "CREATE INDEX geo_profile_site_idx ON public.geo_profiles USING btree (tenant_id, site_id, id)"
+        },
+        {
+          "name": "geo_profiles_pkey",
+          "definition": "CREATE UNIQUE INDEX geo_profiles_pkey ON public.geo_profiles USING btree (id)"
+        },
+        {
+          "name": "geo_source_version_idx",
+          "definition": "CREATE UNIQUE INDEX geo_source_version_idx ON public.geo_assessments USING btree (tenant_id, source_audit_id, methodology_version, profile_revision)"
+        }
+      ]
+    }
+  },
+  "applicationRole": {
+    "rolsuper": false,
+    "rolcreatedb": false,
+    "rolcreaterole": false,
+    "schema_create": false,
+    "assessment_dml": true,
+    "profile_dml": true,
+    "identity_usage": true,
+    "schemaMutationDenied": true,
+    "nativeCrudAllowed": true,
+    "crossTenantReferenceRejected": true,
+    "probeRowsRolledBack": true,
+    "defaultGrantsInherited": true
+  },
+  "cleanInstall": {
+    "migrationCount": 7,
+    "restrictedFixtureRole": true
+  }
+}

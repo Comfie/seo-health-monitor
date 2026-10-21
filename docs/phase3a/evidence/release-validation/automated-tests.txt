@@ -1,0 +1,12 @@
+
+> seo-health-monitor@0.1.0 test
+> vitest run
+
+
+ RUN  v5.0.4 <project>
+
+
+ Test Files  25 passed (25)
+      Tests  355 passed (355)
+   Start at  20:42:53
+   Duration  49.12s (tests 86%, import 13%, transform 1%)

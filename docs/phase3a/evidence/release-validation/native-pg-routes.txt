@@ -1,0 +1,44 @@
+GRANT
+NOTICE:  truncate cascades to table "audits"
+NOTICE:  truncate cascades to table "checks"
+NOTICE:  truncate cascades to table "google_accounts"
+NOTICE:  truncate cascades to table "issues"
+NOTICE:  truncate cascades to table "pages"
+NOTICE:  truncate cascades to table "performance_results"
+NOTICE:  truncate cascades to table "search_console_connections"
+NOTICE:  truncate cascades to table "search_snapshots"
+NOTICE:  truncate cascades to table "sites"
+NOTICE:  truncate cascades to table "auth_account"
+NOTICE:  truncate cascades to table "auth_session"
+NOTICE:  truncate cascades to table "administrators"
+NOTICE:  truncate cascades to table "beta_invitations"
+NOTICE:  truncate cascades to table "memberships"
+NOTICE:  truncate cascades to table "account_activity"
+NOTICE:  truncate cascades to table "sqlite_imports"
+NOTICE:  truncate cascades to table "background_jobs"
+NOTICE:  truncate cascades to table "usage_records"
+NOTICE:  truncate cascades to table "search_console_jobs"
+NOTICE:  truncate cascades to table "operational_events"
+NOTICE:  truncate cascades to table "geo_assessments"
+NOTICE:  truncate cascades to table "geo_profiles"
+NOTICE:  truncate cascades to table "google_oauth_states"
+TRUNCATE TABLE
+
+ RUN  v5.0.4 <linux-project>
+
+ ✓ tests/geo-native-release.test.ts (18 tests) 16120ms
+   ✓ GEO PostgreSQL persistence, tenant routes and worker safety (18)
+     ✓ requires a session, origin and valid IDs 458ms
+     ✓ atomically stores GEO in the existing bounded, fenced worker completion 1576ms
+     ✓ denies another tenant and administrators access to customer assessments 1096ms
+     ✓ isolates owner confirmations and appends a new assessment without rewriting history 698ms
+     ✓ renders owned pdf reports with private headers 735ms
+     ✓ includes GEO in the existing SEO JSON report and private account export 665ms
+     ✓ covers GEO in the existing backup table discovery 347ms
+     ✓ never commits GEO for cancellation or stale leases 1185ms
+     ✓ throttles repeated assessments independently of provider budgets 1152ms
+
+ Test Files  1 passed (1)
+      Tests  18 passed (18)
+   Start at  21:44:04
+   Duration  33.29s (tests 51%, import 45%, transform 4%)
