@@ -1,3 +1,4 @@
+import { sliceText } from "@/lib/text";
 import { isUtilityPage } from "./checks/helpers";
 import { runChecks } from "./checks";
 import { collectLocalSignals } from "./local-signals";
@@ -30,7 +31,7 @@ export function inlinksFrom(pages: PageData[]): Record<string, string[]> {
 export function slimPage(page: PageData): Record<string, unknown> {
   if (!page.extracted) return { ...page };
   const { shingles: _shingles, bodyText, ...extracted } = page.extracted;
-  return { ...page, extracted: { ...extracted, bodyText: bodyText.slice(0, 1500) } };
+  return { ...page, extracted: { ...extracted, bodyText: sliceText(bodyText, 1500) } };
 }
 
 export function analyseAudit(ctx: AuditContext) {

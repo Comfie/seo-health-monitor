@@ -83,6 +83,21 @@ const jobOf = async (auditId: number, kind: "audit" | "pagespeed" = "audit") =>
   (await db.select().from(saasSchema.jobs).where(and(eq(saasSchema.jobs.auditId, auditId), eq(saasSchema.jobs.kind, kind))))[0];
 
 describe("tenant audit execution", () => {
+  it("saves page previews when an emoji crosses a text limit", async () => {
+    const auditId = await start(alice, aliceSite);
+    const preview = "a".repeat(1499);
+    const crawlText = `${preview}🚧${"b".repeat(6498)}`;
+    const home = htmlPage("/", page(`<p>${crawlText}🚧 after both limits</p>`));
+    const lease = (await claimJob(db, "w1", settings, timing, now()))!;
+
+    expect(await executeJob(deps({ crawl: async () => crawlContext([home]) }), lease, control())).toBe("completed");
+    const [stored] = await db.select().from(saasSchema.pages).where(eq(saasSchema.pages.auditId, auditId));
+    expect(stored.data.extracted).toMatchObject({
+      bodyText: preview,
+      geo: { text: crawlText, textComplete: false },
+    });
+  });
+
   it("lets two customers audit the same public domain with separate results and history", async () => {
     const a = await start(alice, aliceSite);
     const b = await start(bob, bobSite);

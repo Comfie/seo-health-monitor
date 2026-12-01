@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import * as cheerio from "cheerio";
 import type { ExtractedPage, FormInfo, JsonLdBlock, LinkInfo } from "@/lib/audit/types";
+import { sliceText } from "@/lib/text";
 import { isSameSite, resolveHref } from "./url";
 
 const CTA_PATTERN =
@@ -296,13 +297,14 @@ export function extractPage(html: string, pageUrl: string, siteHost: string): Ex
   const body = $("body").clone();
   body.find("script, style, noscript, template, svg, iframe, canvas").remove();
   const bodyText = clean(body.text());
+  const bodySample = sliceText(bodyText, 8000);
   const directives: Record<string, string> = {};
   head.find('meta[name]').each((_, el) => {
     const name = ($(el).attr('name') ?? '').toLowerCase();
     if (['robots', 'googlebot', 'bingbot', 'oai-searchbot'].includes(name)) directives[name] = [directives[name], $(el).attr('content')].filter(Boolean).join(', ').slice(0, 2000);
   });
   const geo: import('@/lib/geo/types').GeoPageEvidence = {
-    version: 1, text: bodyText.slice(0, 8000), textComplete: bodyText.length <= 8000,
+    version: 1, text: bodySample, textComplete: bodyText.length <= 8000,
     introduction: clean(body.find('main p, article p, p').first().text()).slice(0, 600),
     author: clean(head.find('meta[name="author" i]').attr('content') ?? $('a[rel~="author"], [itemprop="author"]').first().text()).slice(0, 200) || null,
     dates: $('time[datetime]').map((_, el) => $(el).attr('datetime') ?? '').get().slice(0, 10),
@@ -348,7 +350,7 @@ export function extractPage(html: string, pageUrl: string, siteHost: string): Ex
     wordCount,
     contentHash: crypto.createHash("sha1").update(bodyText.toLowerCase()).digest("hex"),
     shingles: shingleSketch(bodyText),
-    bodyText: bodyText.slice(0, 8000),
+    bodyText: bodySample,
     telLinks: [...telLinks].slice(0, 10),
     whatsappLinks: [...whatsappLinks].slice(0, 10),
     mailtoLinks: [...mailtoLinks].slice(0, 10),
